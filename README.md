@@ -1,6 +1,6 @@
 # DraftKit3D
 
-Open-source core of [draftkit3d.com](https://draftkit3d.com), a browser workbench that turns a text description into an editable parametric part you can download as STEP, STL or 3MF.
+Open-source core of [draftkit3d.com](https://draftkit3d.com), a browser workbench that turns a text description into an editable parametric part you can download as STEP or STL (3MF export is planned).
 
 - **Parametric generators**: plain JavaScript modules with typed parameters, a pure `validate()` that catches unprintable or impossible sizes, and a `build()` that makes a solid with [Replicad](https://replicad.xyz).
 - **CAD worker core**: a message handler you run inside a Web Worker. It builds, exports STL and STEP, and imports STEP. Where the kernel comes from (CDN, npm or self-hosted) is up to the host.
@@ -8,7 +8,7 @@ Open-source core of [draftkit3d.com](https://draftkit3d.com), a browser workbenc
 
 ## Status
 
-Early. One generator so far (`mounting-plate`: a two-hole plate). More generators, the text-to-CAD pipeline and 3MF export are in progress.
+Early. One generator so far (`mounting-plate`: a two-hole plate). More generators and 3MF export are planned.
 
 ## Use
 
