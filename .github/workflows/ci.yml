@@ -1,0 +1,20 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths-ignore:
+      - 'docs/**'
+      - '**/*.md'
+jobs:
+  test:
+    runs-on: ${{ vars.CI_RUNNER_MODE == 'germany' && 'spring-ci-build' || 'ubuntu-latest' }}
+    timeout-minutes: ${{ vars.CI_RUNNER_MODE == 'germany' && 60 || 30 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm test

@@ -1,0 +1,10 @@
+.env*
+*.local.*
+
+node_modules/
+coverage/
+.DS_Store
+*.stl
+*.step
+*.stp
+*.3mf
