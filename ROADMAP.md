@@ -13,7 +13,7 @@ code, from an AI assistant over MCP, or from the command line.
 
 ## Planned, in order
 1. **More generators**, the same ones the website ships: Gridfinity bin and baseplate,
-   enclosure, spur gear, box with lid. Each one is published here on the day its page goes live.
+   enclosure, spur gear, box with lid. They are published here gradually, in weekly batches.
 2. **Mesh tools** behind the STL viewer and STL editor: read STL / 3MF / OBJ,
    measure size, volume and triangles, lay flat, scale, mirror, plane cut, merge, light repair.
 3. **MCP server** (`npx draftkit3d-mcp`), local and free. Your AI assistant
