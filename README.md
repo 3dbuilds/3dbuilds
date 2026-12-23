@@ -8,7 +8,7 @@ Open-source core of [draftkit3d.com](https://draftkit3d.com), a browser workbenc
 
 ## Status
 
-Early. One generator so far (`mounting-plate`: a two-hole plate). More generators and 3MF export are planned.
+Early. Three generators so far: `mounting-plate` (a two-hole plate), `gridfinity-bin` and `gridfinity-baseplate`. More generators and 3MF export are planned.
 
 ## Use
 
