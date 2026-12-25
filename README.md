@@ -1,6 +1,8 @@
-# DraftKit3D
+# 3dbuilds
 
-Open-source core of [draftkit3d.com](https://draftkit3d.com), a browser workbench that turns a text description into an editable parametric part you can download as STEP or STL (3MF export is planned).
+Open-source core of [3dbuilds.io](https://3dbuilds.io): describe a part in plain words, get a 3D model you can resize, and download it as STL, 3MF or STEP. This repository holds the parametric generators and the CAD worker behind it.
+
+Try it in the browser, free and without an account: [text to CAD](https://3dbuilds.io/text-to-cad) · [Gridfinity generator](https://3dbuilds.io/gridfinity-generator) · [STL viewer](https://3dbuilds.io/stl-viewer) · [STL editor](https://3dbuilds.io/stl-editor) · [3MF to STL](https://3dbuilds.io/3mf-to-stl)
 
 - **Parametric generators**: plain JavaScript modules with typed parameters, a pure `validate()` that catches unprintable or impossible sizes, and a `build()` that makes a solid with [Replicad](https://replicad.xyz).
 - **CAD worker core**: a message handler you run inside a Web Worker. It builds, exports STL and STEP, and imports STEP. Where the kernel comes from (CDN, npm or self-hosted) is up to the host.
@@ -8,12 +10,12 @@ Open-source core of [draftkit3d.com](https://draftkit3d.com), a browser workbenc
 
 ## Status
 
-Early. Three generators so far: `mounting-plate` (a two-hole plate), `gridfinity-bin` and `gridfinity-baseplate`. More generators and 3MF export are planned.
+Early. Three generators so far: `mounting-plate` (a two-hole plate), `gridfinity-bin` and `gridfinity-baseplate`. This package exports STL and STEP; the website also saves 3MF, and that writer will move here. The package is not on npm yet. The project was called DraftKit3D until December 2026.
 
 ## Use
 
 ```js
-import { createHandler, generators, defaults } from 'draftkit3d';
+import { createHandler, generators, defaults } from '3dbuilds';
 
 const handle = createHandler(async () => {
   const r = await import('replicad');
@@ -46,4 +48,4 @@ Create `src/generators/<id>.js` exporting `id`, `params`, `validate(p)` and `bui
 
 ## License
 
-MIT for DraftKit3D's code. The dependencies keep their own licenses: OpenCascade is LGPL-2.1, used unmodified as a separate module. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT for the code in this repository. The dependencies keep their own licenses: OpenCascade is LGPL-2.1, used unmodified as a separate module. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
