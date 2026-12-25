@@ -1,7 +1,7 @@
 {
-  "name": "draftkit3d",
+  "name": "3dbuilds",
   "version": "0.1.0",
-  "description": "Parametric part generators and a browser CAD worker (Replicad + OpenCascade WASM) behind draftkit3d.com",
+  "description": "Parametric part generators and a browser CAD worker (Replicad + OpenCascade WASM) behind 3dbuilds.io",
   "license": "MIT",
   "type": "module",
   "main": "src/index.js",
@@ -14,7 +14,7 @@
     "replicad": "1.2.2",
     "replicad-opencascadejs": "1.2.1"
   },
-  "repository": { "type": "git", "url": "https://github.com/xspring1982/draftkit3D.git" },
-  "homepage": "https://draftkit3d.com",
+  "repository": { "type": "git", "url": "git+https://github.com/3dbuilds/3dbuilds.git" },
+  "homepage": "https://3dbuilds.io",
   "keywords": ["text to cad", "cad", "replicad", "opencascade", "3d printing", "stl", "step", "parametric"]
 }
