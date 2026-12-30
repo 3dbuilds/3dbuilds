@@ -4,6 +4,12 @@ What each version changes for the player, and what your own `game/` needs for it
 
 The list begins at 0.1.0-dev.73. If your game is older, read all of it and play the game once from start to end after the upgrade.
 
+## 0.1.2
+
+**For the player:** nothing changes.
+
+**In `game/`:** nothing is needed. The README now says that any AI coding app that can change files will do, not only Claude Code and Codex.
+
 ## 0.1.1
 
 **For the player:** nothing changes.

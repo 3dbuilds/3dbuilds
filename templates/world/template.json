@@ -1,6 +1,6 @@
 {
- "version": "0.1.1",
- "build": "04f031f48ea1",
+ "version": "0.1.2",
+ "build": "caac5d82f099",
  "source": {
   "repository": "https://github.com/3dbuilds/3dbuilds.git",
   "folder": "templates/world",
@@ -11,11 +11,11 @@
   "AGENTS.md": "557cc86bc04900746bfc04633de70e7c3688bf9f81cf906faa7430d41b67e918",
   "CLAUDE.md": "557cc86bc04900746bfc04633de70e7c3688bf9f81cf906faa7430d41b67e918",
   "LICENSE": "1d2d8b48a74984e1b6b75646260d7fcf5d0090f00590dbfad33049630b67805a",
-  "README.md": "562615afb9897146e5404fb2805cf0cb76ded142ec997d1bc1a758e9d15d7d86",
-  "README.zh-CN.md": "0e046466b5e030c70aef28bc96bd4b6a58e35560bd58182104845ad49c9a3a25",
+  "README.md": "37dc4131e5f2cf8f399a5e2bf0e35f8148aa167f8428f03c4e1c31360bae7e38",
+  "README.zh-CN.md": "93f6b98f70067757e77e3b4c91f42f73beb7358453014d1281a88fae4b978a13",
   "SOURCES.md": "0dc589af10db18adb2bfc5eee47b1f83dee2ce19abcce81cc9ec2160985fc523",
   "START.md": "d6a9d28e20a302609ef800165f9f78dc2945cda558919ebbda3f050365d63817",
-  "UPGRADING.md": "e3b40b685326e0d1f10035daf26908490842b4fe0a218755cbb485c329ae96a3",
+  "UPGRADING.md": "ca8fa4f454203e3d5d4980521901c06297e1400b0b16d1fc0d6ed2bbfa1af952",
   "engine/index.html": "948222be15361569309ec7d967f3b89265cf30b29675851438649444fdb3a238",
   "engine/public/audio/arrive.mp3": "d645e3d83552237022e93dae36fe04bddebe148e9666b8368e1e8f08351a0c2a",
   "engine/public/audio/click.mp3": "ba8bbea48893b8d5cad35f0cfb308c3d6b7dc12009bc781cebc73c4b1e289e78",

@@ -12,7 +12,7 @@
 
 ## 开始
 
-在一个空文件夹里打开 Claude Code 或 Codex，对它说：
+在一个空文件夹里打开你的 AI 编程工具（Claude Code、Codex，或其他能改文件的工具），对它说：
 
 > 读 https://github.com/3dbuilds/3dbuilds/blob/main/templates/world/START.md，带我做一个关于某个地方的 3D 游戏。
 

@@ -12,7 +12,7 @@ For people with an idea for a place who have never made a 3D game, and for devel
 
 ## Start
 
-Open Claude Code or Codex in an empty folder and say:
+Open your AI coding app (Claude Code, Codex or another one that can change files) in an empty folder and say:
 
 > Read https://github.com/3dbuilds/3dbuilds/blob/main/templates/world/START.md and help me make a 3D game about a place.
 
