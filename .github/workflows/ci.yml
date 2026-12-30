@@ -6,6 +6,7 @@ on:
     paths-ignore:
       - 'docs/**'
       - '**/*.md'
+      - 'models/**'
 jobs:
   test:
     runs-on: ${{ vars.CI_RUNNER_MODE == 'germany' && 'spring-ci-build' || 'ubuntu-latest' }}

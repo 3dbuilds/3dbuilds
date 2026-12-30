@@ -8,6 +8,10 @@ Try it in the browser, free and without an account: [text to CAD](https://3dbuil
 - **CAD worker core**: a message handler you run inside a Web Worker. It builds, exports STL and STEP, and imports STEP. Where the kernel comes from (CDN, npm or self-hosted) is up to the host.
 - **Local first**: geometry runs in the browser with OpenCascade compiled to WebAssembly. Files are not uploaded to build or export them.
 
+## Free 3D models
+
+[models/](models/) holds free 3D models made at 3dbuilds: GLB files made with AI (full and light) and parts as STEP and STL, each with its credit line. A list of models from Scenario's 3D Collection comes with them, as links. The code in this repository is MIT; the models are [CC BY 4.0](models/LICENSE).
+
 ## Status
 
 Early. Three generators so far: `mounting-plate` (a two-hole plate), `gridfinity-bin` and `gridfinity-baseplate`. This package exports STL and STEP; the website also saves 3MF, and that writer will move here. The package is not on npm yet. The project was called DraftKit3D until December 2026.
@@ -48,4 +52,4 @@ Create `src/generators/<id>.js` exporting `id`, `params`, `validate(p)` and `bui
 
 ## License
 
-MIT for the code in this repository. The dependencies keep their own licenses: OpenCascade is LGPL-2.1, used unmodified as a separate module. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT for the code in this repository. The models and pictures in [models/](models/) and in the models releases are CC BY 4.0, see [models/LICENSE](models/LICENSE). The dependencies keep their own licenses: OpenCascade is LGPL-2.1, used unmodified as a separate module. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

@@ -1,0 +1,2526 @@
+{
+ "version": 1,
+ "release": "models-v1",
+ "updated": "2026-12-30",
+ "count": 107,
+ "models": [
+  {
+   "slug": "fox-explorer",
+   "name": "Fox explorer",
+   "category": "Characters",
+   "author": "3dbuilds",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Fox explorer\" by 3dbuilds, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://3dbuilds.io",
+   "aiGenerated": true,
+   "provenance": {
+    "generator": "Tripo H3.5",
+    "orderedThrough": "fal",
+    "startedFrom": "words",
+    "note": "AI-generated with Tripo, ordered through fal or Runware. Offered under CC BY 4.0 to the extent of the rights we hold. A reminder from the suppliers' terms, not a condition we add to the license: they do not allow these outputs to be used to develop or train AI models that compete with Tripo's."
+   },
+   "madeWith": "Tripo H3.5",
+   "prompt": "A fox explorer with a backpack, a teal scarf and a compass",
+   "promptNote": "The words this model began with.",
+   "preview": "pictures/fox-explorer.webp",
+   "page": null,
+   "hosted": true,
+   "files": [
+    {
+     "path": "release/fox-explorer.glb",
+     "format": "glb",
+     "bytes": 21451624,
+     "sha256": "0820feda39a57205de1f9f1a95385a7a5a49dcb26a31936d2875aad610879d45",
+     "triangles": 491756,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/fox-explorer.glb"
+    },
+    {
+     "path": "release/fox-explorer-light.glb",
+     "format": "glb",
+     "bytes": 6495732,
+     "sha256": "7754d1932c2c0040b4b0706519e7ed6d021ec8b6312df11f55f653bf4a3b26dd",
+     "triangles": 98000,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/fox-explorer-light.glb",
+     "light": true
+    }
+   ]
+  },
+  {
+   "slug": "robot-gardener",
+   "name": "Robot gardener",
+   "category": "Characters",
+   "author": "3dbuilds",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Robot gardener\" by 3dbuilds, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://3dbuilds.io",
+   "aiGenerated": true,
+   "provenance": {
+    "generator": "Tripo H3.5",
+    "orderedThrough": "Runware",
+    "startedFrom": "words",
+    "note": "AI-generated with Tripo, ordered through fal or Runware. Offered under CC BY 4.0 to the extent of the rights we hold. A reminder from the suppliers' terms, not a condition we add to the license: they do not allow these outputs to be used to develop or train AI models that compete with Tripo's."
+   },
+   "madeWith": "Tripo H3.5",
+   "prompt": "A friendly robot gardener with a sunflower on its head, holding a watering can",
+   "promptNote": "Written to fit the finished model.",
+   "preview": "pictures/robot-gardener.webp",
+   "page": null,
+   "hosted": true,
+   "files": [
+    {
+     "path": "release/robot-gardener.glb",
+     "format": "glb",
+     "bytes": 41827268,
+     "sha256": "7dff3462693d71076cbd9549508457e660d83daed4a6b3dbf578729f1ccb6007",
+     "triangles": 999808,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/robot-gardener.glb"
+    },
+    {
+     "path": "release/robot-gardener-light.glb",
+     "format": "glb",
+     "bytes": 5364872,
+     "sha256": "9e2eb89d70f11fe6feee81c7c6e2ea7bda6cec79ec2f5ae53789ef8110acf5a5",
+     "triangles": 98000,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/robot-gardener-light.glb",
+     "light": true
+    }
+   ]
+  },
+  {
+   "slug": "siamese-kitten",
+   "name": "Siamese kitten",
+   "category": "Animals",
+   "author": "3dbuilds",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Siamese kitten\" by 3dbuilds, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://3dbuilds.io, based on a photo by Aquinassixthway (https://commons.wikimedia.org/wiki/File:Siamese_cat_HD.jpg), CC0 1.0",
+   "aiGenerated": true,
+   "provenance": {
+    "generator": "Tripo H3.1",
+    "orderedThrough": "fal",
+    "startedFrom": "photo",
+    "note": "AI-generated with Tripo, ordered through fal or Runware. Offered under CC BY 4.0 to the extent of the rights we hold. A reminder from the suppliers' terms, not a condition we add to the license: they do not allow these outputs to be used to develop or train AI models that compete with Tripo's."
+   },
+   "madeWith": "Tripo H3.1",
+   "prompt": "A felt plush toy kitten with a cream body, dark mask, big flat round blue eyes and a small blue scarf, standing on four stub legs",
+   "promptNote": "Written to fit the finished model.",
+   "photo": {
+    "author": "Aquinassixthway",
+    "url": "https://commons.wikimedia.org/wiki/File:Siamese_cat_HD.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+   },
+   "preview": "pictures/siamese-kitten.webp",
+   "page": null,
+   "hosted": true,
+   "files": [
+    {
+     "path": "release/siamese-kitten.glb",
+     "format": "glb",
+     "bytes": 19569392,
+     "sha256": "2bb836743c9ef9a0c69de8929a176d38f8cce36d74a525d506db1abe3227d055",
+     "triangles": 486876,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/siamese-kitten.glb"
+    },
+    {
+     "path": "release/siamese-kitten-light.glb",
+     "format": "glb",
+     "bytes": 5257068,
+     "sha256": "5baa44ac6f446554aa3236e9a110f19c6e1b3f0d0f29942cd16993f44d610ccd",
+     "triangles": 98000,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/siamese-kitten-light.glb",
+     "light": true
+    }
+   ]
+  },
+  {
+   "slug": "black-cat",
+   "name": "Black cat",
+   "category": "Animals",
+   "author": "3dbuilds",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Black cat\" by 3dbuilds, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://3dbuilds.io",
+   "aiGenerated": true,
+   "provenance": {
+    "generator": "Tripo H3.1",
+    "orderedThrough": "fal",
+    "startedFrom": "picture",
+    "note": "AI-generated with Tripo, ordered through fal or Runware. Offered under CC BY 4.0 to the extent of the rights we hold. A reminder from the suppliers' terms, not a condition we add to the license: they do not allow these outputs to be used to develop or train AI models that compete with Tripo's."
+   },
+   "madeWith": "Tripo H3.1",
+   "prompt": "A round black toy cat with a huge head, big flat yellow eyes and four stub legs, tail straight up, soft short plush fabric",
+   "promptNote": "Written to fit the finished model.",
+   "preview": "pictures/black-cat.webp",
+   "page": null,
+   "hosted": true,
+   "files": [
+    {
+     "path": "release/black-cat.glb",
+     "format": "glb",
+     "bytes": 17292804,
+     "sha256": "7457ab619798180c4ceeaa85b829e94bd07c878b6791f9f26d5c5e53180659f5",
+     "triangles": 483652,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/black-cat.glb"
+    },
+    {
+     "path": "release/black-cat-light.glb",
+     "format": "glb",
+     "bytes": 4119896,
+     "sha256": "7201a1592978513c3f4f2c8751d7a7321fbb0131c34c60d1eedcf2872ee36c97",
+     "triangles": 98000,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/black-cat-light.glb",
+     "light": true
+    }
+   ]
+  },
+  {
+   "slug": "shiba-inu",
+   "name": "Shiba Inu",
+   "category": "Animals",
+   "author": "3dbuilds",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Shiba Inu\" by 3dbuilds, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://3dbuilds.io, based on a photo by Maja Dumat (https://commons.wikimedia.org/wiki/File:1Shiba_Inu_Kazumi.jpg), CC BY 2.0",
+   "aiGenerated": true,
+   "provenance": {
+    "generator": "Tripo H3.1",
+    "orderedThrough": "fal",
+    "startedFrom": "photo",
+    "note": "AI-generated with Tripo, ordered through fal or Runware. Offered under CC BY 4.0 to the extent of the rights we hold. A reminder from the suppliers' terms, not a condition we add to the license: they do not allow these outputs to be used to develop or train AI models that compete with Tripo's."
+   },
+   "madeWith": "Tripo H3.1",
+   "prompt": "A felt plush toy Shiba Inu with orange and cream fur, a huge round head, big flat dark eyes, an open smile with a pink tongue and a curled tail, standing on four stub legs",
+   "promptNote": "Written to fit the finished model.",
+   "photo": {
+    "author": "Maja Dumat",
+    "url": "https://commons.wikimedia.org/wiki/File:1Shiba_Inu_Kazumi.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+   },
+   "preview": "pictures/shiba-inu.webp",
+   "page": null,
+   "hosted": true,
+   "files": [
+    {
+     "path": "release/shiba-inu.glb",
+     "format": "glb",
+     "bytes": 19713464,
+     "sha256": "880e3d7854f125eb88e0577044de727f2ec4a7adf8a4e1c9f870ddf14eab3923",
+     "triangles": 498644,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/shiba-inu.glb"
+    },
+    {
+     "path": "release/shiba-inu-light.glb",
+     "format": "glb",
+     "bytes": 5335300,
+     "sha256": "d24a1dcc6bd4bf19b1c1ae189f8eac43d6135f62b396485e28d9ac2029a806be",
+     "triangles": 98000,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/shiba-inu-light.glb",
+     "light": true
+    }
+   ]
+  },
+  {
+   "slug": "bernese-mountain-dog",
+   "name": "Bernese mountain dog",
+   "category": "Animals",
+   "author": "3dbuilds",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Bernese mountain dog\" by 3dbuilds, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://3dbuilds.io, based on a photo by FriendlyToaster (https://commons.wikimedia.org/wiki/File:2-BerneseMountainDogInGrass.jpg), CC BY 4.0",
+   "aiGenerated": true,
+   "provenance": {
+    "generator": "Tripo H3.1",
+    "orderedThrough": "fal",
+    "startedFrom": "photo",
+    "note": "AI-generated with Tripo, ordered through fal or Runware. Offered under CC BY 4.0 to the extent of the rights we hold. A reminder from the suppliers' terms, not a condition we add to the license: they do not allow these outputs to be used to develop or train AI models that compete with Tripo's."
+   },
+   "madeWith": "Tripo H3.1",
+   "prompt": "A felt plush toy Bernese mountain dog, black with a white stripe on the face, a white chest and rust paws, a huge round head, floppy ears and an open smile, standing on four stub legs",
+   "promptNote": "Written to fit the finished model.",
+   "photo": {
+    "author": "FriendlyToaster",
+    "url": "https://commons.wikimedia.org/wiki/File:2-BerneseMountainDogInGrass.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "preview": "pictures/bernese-mountain-dog.webp",
+   "page": null,
+   "hosted": true,
+   "files": [
+    {
+     "path": "release/bernese-mountain-dog.glb",
+     "format": "glb",
+     "bytes": 19776088,
+     "sha256": "af15193ca6812641c933eba3752a963dee06eb90546344063f02a77e8976ee66",
+     "triangles": 499950,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/bernese-mountain-dog.glb"
+    },
+    {
+     "path": "release/bernese-mountain-dog-light.glb",
+     "format": "glb",
+     "bytes": 5416524,
+     "sha256": "cb5399beb476cf7d053db38cf100a172125df6072070d726a2e5a3993b8417a2",
+     "triangles": 98000,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/bernese-mountain-dog-light.glb",
+     "light": true
+    }
+   ]
+  },
+  {
+   "slug": "orange-white-cat",
+   "name": "Orange and white cat",
+   "category": "Animals",
+   "author": "3dbuilds",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Orange and white cat\" by 3dbuilds, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://3dbuilds.io, based on a photo by Egor Plenkin (https://commons.wikimedia.org/wiki/File:The_cat_is_behind_the_house_%2855499114711%29.jpg), CC BY 4.0",
+   "aiGenerated": true,
+   "provenance": {
+    "generator": "Tripo H3.1",
+    "orderedThrough": "fal",
+    "startedFrom": "photo",
+    "note": "AI-generated with Tripo, ordered through fal or Runware. Offered under CC BY 4.0 to the extent of the rights we hold. A reminder from the suppliers' terms, not a condition we add to the license: they do not allow these outputs to be used to develop or train AI models that compete with Tripo's."
+   },
+   "madeWith": "Tripo H3.1",
+   "prompt": "A felt plush toy cat with orange fur and darker orange stripes, a white face, belly and tail tip, a huge round head, big flat round green eyes and a pink nose, standing on four stub legs, tail up",
+   "promptNote": "Written to fit the finished model.",
+   "photo": {
+    "author": "Egor Plenkin",
+    "url": "https://commons.wikimedia.org/wiki/File:The_cat_is_behind_the_house_%2855499114711%29.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "preview": "pictures/orange-white-cat.webp",
+   "page": null,
+   "hosted": true,
+   "files": [
+    {
+     "path": "release/orange-white-cat.glb",
+     "format": "glb",
+     "bytes": 19921840,
+     "sha256": "ee1591771d0680d2b6e7d1204c6b5a1409f778f01ebfdcd279b828fd2d4ec0fa",
+     "triangles": 492408,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/orange-white-cat.glb"
+    },
+    {
+     "path": "release/orange-white-cat-light.glb",
+     "format": "glb",
+     "bytes": 5406044,
+     "sha256": "a08cc600f4061706b41511d336d17435882c9f3dc0984301c1a32bc82cc73cf1",
+     "triangles": 98000,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/orange-white-cat-light.glb",
+     "light": true
+    }
+   ]
+  },
+  {
+   "slug": "tabby-cat",
+   "name": "Tabby cat",
+   "category": "Animals",
+   "author": "3dbuilds",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Tabby cat\" by 3dbuilds, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://3dbuilds.io, based on a photo by Collard (https://commons.wikimedia.org/wiki/File:Colossus_the_Cat_2.JPG), CC BY 3.0",
+   "aiGenerated": true,
+   "provenance": {
+    "generator": "Tripo H3.1",
+    "orderedThrough": "fal",
+    "startedFrom": "photo",
+    "note": "AI-generated with Tripo, ordered through fal or Runware. Offered under CC BY 4.0 to the extent of the rights we hold. A reminder from the suppliers' terms, not a condition we add to the license: they do not allow these outputs to be used to develop or train AI models that compete with Tripo's."
+   },
+   "madeWith": "Tripo H3.1",
+   "prompt": "A felt plush toy tabby cat, brown with black stripes, a white muzzle, chest and paws, a huge round head, big flat round yellow eyes and a striped tail, standing on four stub legs",
+   "promptNote": "Written to fit the finished model.",
+   "photo": {
+    "author": "Collard",
+    "url": "https://commons.wikimedia.org/wiki/File:Colossus_the_Cat_2.JPG",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+   },
+   "preview": "pictures/tabby-cat.webp",
+   "page": null,
+   "hosted": true,
+   "files": [
+    {
+     "path": "release/tabby-cat.glb",
+     "format": "glb",
+     "bytes": 20161564,
+     "sha256": "a8f57c6d933436968391610bd403d46b8e6b64ee74d1fb4825bbbcd4c17a31aa",
+     "triangles": 483486,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/tabby-cat.glb"
+    },
+    {
+     "path": "release/tabby-cat-light.glb",
+     "format": "glb",
+     "bytes": 5704660,
+     "sha256": "3b639d3d5ebabe9d3a0cdcfb3927ae888c562c7d78bee9265db343c6458334dc",
+     "triangles": 98000,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/tabby-cat-light.glb",
+     "light": true
+    }
+   ]
+  },
+  {
+   "slug": "black-white-cat",
+   "name": "Black and white cat",
+   "category": "Animals",
+   "author": "3dbuilds",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Black and white cat\" by 3dbuilds, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://3dbuilds.io, based on a photo by Michael from Calgary, AB, Canada (https://commons.wikimedia.org/wiki/File:Almost_a_Cat-astrophe!_%285038611431%29.jpg), CC BY 2.0",
+   "aiGenerated": true,
+   "provenance": {
+    "generator": "Tripo H3.1",
+    "orderedThrough": "fal",
+    "startedFrom": "photo",
+    "note": "AI-generated with Tripo, ordered through fal or Runware. Offered under CC BY 4.0 to the extent of the rights we hold. A reminder from the suppliers' terms, not a condition we add to the license: they do not allow these outputs to be used to develop or train AI models that compete with Tripo's."
+   },
+   "madeWith": "Tripo H3.1",
+   "prompt": "A felt plush toy cat, black with a white chest and white paws, a huge round head, big flat round yellow-green eyes and a small black nose, standing on four stub legs, tail up",
+   "promptNote": "Written to fit the finished model.",
+   "photo": {
+    "author": "Michael from Calgary, AB, Canada",
+    "url": "https://commons.wikimedia.org/wiki/File:Almost_a_Cat-astrophe!_%285038611431%29.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+   },
+   "preview": "pictures/black-white-cat.webp",
+   "page": null,
+   "hosted": true,
+   "files": [
+    {
+     "path": "release/black-white-cat.glb",
+     "format": "glb",
+     "bytes": 19722028,
+     "sha256": "1bbadb1860ef27e35924b2d2be59eb1b4e5a6ea222813c3779469dd4d80a1238",
+     "triangles": 492918,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/black-white-cat.glb"
+    },
+    {
+     "path": "release/black-white-cat-light.glb",
+     "format": "glb",
+     "bytes": 5166564,
+     "sha256": "f0d029d9981aa53439377f8818962037571cc2df5dfd83265b46c6a73c8e73e1",
+     "triangles": 98000,
+     "url": "https://github.com/3dbuilds/3dbuilds/releases/download/models-v1/black-white-cat-light.glb",
+     "light": true
+    }
+   ]
+  },
+  {
+   "slug": "twisted-vase",
+   "name": "Twisted vase",
+   "category": "Parts",
+   "author": "3dbuilds",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Twisted vase\" by 3dbuilds, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://3dbuilds.io",
+   "aiGenerated": false,
+   "madeWith": "Parametric CAD code by 3dbuilds",
+   "adjustable": "Height, twist and wall",
+   "edit": "https://3dbuilds.io/text-to-cad?open=twisted-vase",
+   "preview": "pictures/twisted-vase.webp",
+   "page": null,
+   "hosted": true,
+   "files": [
+    {
+     "path": "parts/twisted-vase.step",
+     "format": "step",
+     "bytes": 270790,
+     "sha256": "4fb6290abcb9fc07222db09fd57b0f0b2bc52855b3b5ea36dac06f1698af3e59",
+     "url": "https://raw.githubusercontent.com/3dbuilds/3dbuilds/main/models/parts/twisted-vase.step"
+    },
+    {
+     "path": "parts/twisted-vase.stl",
+     "format": "stl",
+     "bytes": 4758484,
+     "sha256": "bce14ce0bafff3c8238460ebb292cb6734f75c4c33d3bc8583cdf67874cd8d9a",
+     "url": "https://raw.githubusercontent.com/3dbuilds/3dbuilds/main/models/parts/twisted-vase.stl"
+    }
+   ]
+  },
+  {
+   "slug": "phone-stand",
+   "name": "Phone stand",
+   "category": "Parts",
+   "author": "3dbuilds",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Phone stand\" by 3dbuilds, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://3dbuilds.io",
+   "aiGenerated": false,
+   "madeWith": "Parametric CAD code by 3dbuilds",
+   "adjustable": "Angle, width and lip",
+   "edit": "https://3dbuilds.io/text-to-cad?open=phone-stand",
+   "preview": "pictures/phone-stand.webp",
+   "page": null,
+   "hosted": true,
+   "files": [
+    {
+     "path": "parts/phone-stand.step",
+     "format": "step",
+     "bytes": 203190,
+     "sha256": "7b2fb5a93d980f0da797944e83d3c13b6984854e789207a72c1c743ec818cee1",
+     "url": "https://raw.githubusercontent.com/3dbuilds/3dbuilds/main/models/parts/phone-stand.step"
+    },
+    {
+     "path": "parts/phone-stand.stl",
+     "format": "stl",
+     "bytes": 57784,
+     "sha256": "ff7442f9ff12b8fb69b67ddfce886376764f4a367ed1103560c51e9dec0ed999",
+     "url": "https://raw.githubusercontent.com/3dbuilds/3dbuilds/main/models/parts/phone-stand.stl"
+    }
+   ]
+  },
+  {
+   "slug": "desk-organizer",
+   "name": "Desk organizer",
+   "category": "Parts",
+   "author": "3dbuilds",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Desk organizer\" by 3dbuilds, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://3dbuilds.io",
+   "aiGenerated": false,
+   "madeWith": "Parametric CAD code by 3dbuilds",
+   "adjustable": "Heights and tray width",
+   "edit": "https://3dbuilds.io/text-to-cad?open=desk-organizer",
+   "preview": "pictures/desk-organizer.webp",
+   "page": null,
+   "hosted": true,
+   "files": [
+    {
+     "path": "parts/desk-organizer.step",
+     "format": "step",
+     "bytes": 1340009,
+     "sha256": "95587d5e2083dab953d24e1d15efa1a8f1f1eac3ef03f8c75f619173efb16596",
+     "url": "https://raw.githubusercontent.com/3dbuilds/3dbuilds/main/models/parts/desk-organizer.step"
+    },
+    {
+     "path": "parts/desk-organizer.stl",
+     "format": "stl",
+     "bytes": 155084,
+     "sha256": "95294c220cf466bd8dfd1a9299987c43e178780c0be3c62eb1c5096d10a94004",
+     "url": "https://raw.githubusercontent.com/3dbuilds/3dbuilds/main/models/parts/desk-organizer.stl"
+    }
+   ]
+  },
+  {
+   "slug": "headphone-stand",
+   "name": "Headphone stand",
+   "category": "Parts",
+   "author": "3dbuilds",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Headphone stand\" by 3dbuilds, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://3dbuilds.io",
+   "aiGenerated": false,
+   "madeWith": "Parametric CAD code by 3dbuilds",
+   "adjustable": "Height and base",
+   "edit": "https://3dbuilds.io/text-to-cad?open=headphone-stand",
+   "preview": "pictures/headphone-stand.webp",
+   "page": null,
+   "hosted": true,
+   "files": [
+    {
+     "path": "parts/headphone-stand.step",
+     "format": "step",
+     "bytes": 83971,
+     "sha256": "fbd1c85e0bc52758a1a007f4075144a27170331a696eac04f69b1d4580d3c9de",
+     "url": "https://raw.githubusercontent.com/3dbuilds/3dbuilds/main/models/parts/headphone-stand.step"
+    },
+    {
+     "path": "parts/headphone-stand.stl",
+     "format": "stl",
+     "bytes": 259084,
+     "sha256": "50872c38a8ccc731a920fe78105467019efedbb4c8ab9f416654eeb0f2cf1fb3",
+     "url": "https://raw.githubusercontent.com/3dbuilds/3dbuilds/main/models/parts/headphone-stand.stl"
+    }
+   ]
+  },
+  {
+   "slug": "planetary-gear-toy",
+   "name": "Planetary gear toy",
+   "category": "Parts",
+   "author": "3dbuilds",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Planetary gear toy\" by 3dbuilds, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), https://3dbuilds.io",
+   "aiGenerated": false,
+   "madeWith": "Parametric CAD code by 3dbuilds",
+   "adjustable": "Thickness and clearance",
+   "edit": "https://3dbuilds.io/text-to-cad?open=planetary-gear",
+   "preview": "pictures/planetary-gear-toy.webp",
+   "page": null,
+   "hosted": true,
+   "files": [
+    {
+     "path": "parts/planetary-gear-toy.step",
+     "format": "step",
+     "bytes": 2078303,
+     "sha256": "dc54cec9b005c5d112217a6e01d6ccceb06f5136e5f8b82855d33b8081a0c720",
+     "url": "https://raw.githubusercontent.com/3dbuilds/3dbuilds/main/models/parts/planetary-gear-toy.step"
+    },
+    {
+     "path": "parts/planetary-gear-toy.stl",
+     "format": "stl",
+     "bytes": 169284,
+     "sha256": "3c023ca363bf7d4923a871d2accb7beb33cd5d64133911058d67ef141fe17d46",
+     "url": "https://raw.githubusercontent.com/3dbuilds/3dbuilds/main/models/parts/planetary-gear-toy.stl"
+    }
+   ]
+  },
+  {
+   "slug": "toaster-robot",
+   "name": "Toaster robot",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Toaster robot\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A blue robot with large eyes and a wide smile holds a slice of toast, while two more slices stick out from its head, standing upright.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_6sr2yjXWiCByHSEG2p3ZicUK/output.glb?download=true",
+     "megabytes": 5.9,
+     "triangles": 36580
+    }
+   ]
+  },
+  {
+   "slug": "spiky-armor-brawler",
+   "name": "Spiky armor brawler",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Spiky armor brawler\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A cartoon character with spiky purple hair, spiked armor, purple boots, and a blue mask stands ready with clenched fists and a confident, determined expression.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_yc24TSBPtvziut9EKwxPR9WS/output.glb?download=true",
+     "megabytes": 11.1,
+     "triangles": 92332
+    }
+   ]
+  },
+  {
+   "slug": "lizard-adventurer",
+   "name": "Lizard adventurer",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Lizard adventurer\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A cartoon lizard character with bright green scales, yellow underbelly, big orange eyes, and two orange horns, stands upright in brown adventure gear and wrappings.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_38ozcH8fQ3t3HXr1kMTWnpwS/output.glb?download=true",
+     "megabytes": 9.8,
+     "triangles": 92660
+    }
+   ]
+  },
+  {
+   "slug": "cartoon-miner",
+   "name": "Cartoon miner",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Cartoon miner\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A stout cartoon miner with a big orange beard, a gray helmet with a lamp, a blue shirt and a wide leather belt, arms spread",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/017749786b03739b/2d0d1e28991e4220.glb?download=true",
+     "megabytes": 5.1,
+     "triangles": 244326
+    }
+   ]
+  },
+  {
+   "slug": "orange-suit-astronaut",
+   "name": "Orange suit astronaut",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Orange suit astronaut\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A cartoon-style astronaut wearing an orange spacesuit with black gloves and boots stands against a plain white background.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_BN773GSonQYeXzRrq7JH2pts/output.glb?download=true",
+     "megabytes": 1.6,
+     "triangles": 8618
+    }
+   ]
+  },
+  {
+   "slug": "baker",
+   "name": "Baker",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Baker\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A cartoon-style baker character in a flour-dusted apron and tall white hat, holding a rolling pin, rounded friendly proportions, standing in a neutral A-pose, no background elements, no text.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_q9pwwu7Ao5tiQo2QSLE5dSvU/output.glb?download=true",
+     "megabytes": 7.8,
+     "triangles": 46136
+    }
+   ]
+  },
+  {
+   "slug": "mossy-wood-golem",
+   "name": "Mossy forest warrior",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Mossy forest warrior\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A big cartoon forest warrior with long red hair and a beard, bark-brown skin plates, green moss on the shoulders and a wide leather belt, standing",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_Lfd5tqLimGQtrD7ifXzKcmjG/output.glb?download=true",
+     "megabytes": 11.5,
+     "triangles": 92796
+    }
+   ]
+  },
+  {
+   "slug": "robot-owl-companion",
+   "name": "Robot owl companion",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Robot owl companion\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A chibi-style robotic owl companion with round LED eyes and articulated metal feathers in copper and teal, standing pose, game-ready character style, no background elements.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_NoBoh2T1JGB4UgE14YaerA6m/output.glb?download=true",
+     "megabytes": 9.1,
+     "triangles": 50432
+    }
+   ]
+  },
+  {
+   "slug": "teal-toy-robot",
+   "name": "Teal toy robot",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Teal toy robot\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A cute rounded cartoon toy robot in glossy teal and yellow plastic, with a round visor and a small antenna",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_Q8s54mKEC5Y88KwDvDTeHEte/output.glb?download=true",
+     "megabytes": 1.6,
+     "triangles": 68969
+    }
+   ]
+  },
+  {
+   "slug": "frog-shaman",
+   "name": "Frog shaman",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Frog shaman\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A green, chubby amphibian creature with an open mouth, top hat, feather, tribal necklaces, and holding a spear, stands confidently with a playful expression.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_72kcNQbDvbWmASenp6EuVCbd/output.glb?download=true",
+     "megabytes": 5,
+     "triangles": 35364
+    }
+   ]
+  },
+  {
+   "slug": "orc-in-gold-armor",
+   "name": "Orc in gold armor",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Orc in gold armor\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A green-skinned orc warrior stands ready on a black platform, gripping a large jagged axe and wearing ornate, blue and gold decorated plate armor.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_TLv95TpFHgAnKUeSnf2emT8Q/output.glb?download=true",
+     "megabytes": 23,
+     "triangles": 149986
+    }
+   ]
+  },
+  {
+   "slug": "low-poly-samurai",
+   "name": "Samurai in gray armor",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Samurai in gray armor\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A low-poly stylized samurai warrior in geometric faceted armor plates, katana sheathed at the hip, standing in a neutral A-pose, minimalist indie-game character style, no background elements, no text.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_kFNCBqe3dmnf6mvGNFLS6EBs/output.glb?download=true",
+     "megabytes": 6.7,
+     "triangles": 8289
+    }
+   ]
+  },
+  {
+   "slug": "jeweled-pauldron-warrior",
+   "name": "Jeweled pauldron warrior",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Jeweled pauldron warrior\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A muscular cartoon warrior stands with a fierce expression, armored in gray spiked gear with jewel-encrusted shoulder pads, ready for battle on a white background.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_H1P7W8Vh5CtUannxbEEErXVk/output.glb?download=true",
+     "megabytes": 11.2,
+     "triangles": 95004
+    }
+   ]
+  },
+  {
+   "slug": "orange-beard-warrior",
+   "name": "Orange beard warrior",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Orange beard warrior\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A muscular cartoon warrior with bright orange hair and beard wears dark sunglasses, spiked teal shoulder armor, and a brown harness. Bold tattoo displayed on arm.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_mAxUYz77RFsAK8Uz31hYni9C/output.glb?download=true",
+     "megabytes": 10,
+     "triangles": 96296
+    }
+   ]
+  },
+  {
+   "slug": "red-skinned-warrior",
+   "name": "Red-skinned warrior",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Red-skinned warrior\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A muscular cartoon warrior with bright red skin and a fierce expression stands ready, clad in spiked gray armor on his shoulders, arms, and legs.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_EzZg1oiHQ5qCBQbytcHxND8e/output.glb?download=true",
+     "megabytes": 6.9,
+     "triangles": 96744
+    }
+   ]
+  },
+  {
+   "slug": "cyber-eye-skeleton",
+   "name": "Cyber eye skeleton",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Cyber eye skeleton\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A skeleton figure with a glowing blue cybernetic eye and spiked armor adorned with bones, engraved symbols, and dark buttons stares intensely forward, mouth ajar.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_2Qx5WVYDj8RECQ27hYVo4aMC/output.glb?download=true",
+     "megabytes": 10.7,
+     "triangles": 95638
+    }
+   ]
+  },
+  {
+   "slug": "rag-doll-with-a-red-scarf",
+   "name": "Rag doll with a red scarf",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Rag doll with a red scarf\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A small fabric doll with a stitched smile, button eyes, red scarf, and wooden arms stands upright, displaying a red spiral emblem on its body.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_Gj2vnBirnvCWBM5746jeM3Ln/output.glb?download=true",
+     "megabytes": 6.2,
+     "triangles": 37670
+    }
+   ]
+  },
+  {
+   "slug": "orc-marauder",
+   "name": "Orc marauder",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Orc marauder\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A stocky orc marauder in scavenged iron plate armor, tusked jaw and warpaint across weathered green skin, dark fantasy game character, low-poly optimized topology, no floating debris, no text.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_ECR6VmArHqm91P8FDXLgyUwm/output.glb?download=true",
+     "megabytes": 22.5,
+     "triangles": 30795
+    }
+   ]
+  },
+  {
+   "slug": "red-turban-warrior",
+   "name": "Red turban warrior",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Red turban warrior\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A stylized warrior character with a red turban, metal helmet, thick red beard, and leather armor stares intensely forward, appearing ready for battle action.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_7YEa3XsMFUVwQZcddWqjFTZ6/output.glb?download=true",
+     "megabytes": 9.6,
+     "triangles": 97262
+    }
+   ]
+  },
+  {
+   "slug": "gas-mask-goblin",
+   "name": "Gas mask goblin",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Gas mask goblin\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A toy figure with large cartoonish eyes wears a green gas mask and brown hooded cloak, accessorized with shoulder armor and yellow garment, displaying intense expression.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_R82Uh1TYdkQG4ZVam31mx5w4/output.glb?download=true",
+     "megabytes": 10.9,
+     "triangles": 95118
+    }
+   ]
+  },
+  {
+   "slug": "blue-king-with-horns",
+   "name": "Blue king with horns",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Blue king with horns\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "Blue-skinned character with glowing yellow eyes, large white beard, white hair, horns, golden crown, pointed ears, brown strap, and intense expression against a plain background.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_UgMSt7HeoXprqAiUYu2orARc/output.glb?download=true",
+     "megabytes": 9.4,
+     "triangles": 94698
+    }
+   ]
+  },
+  {
+   "slug": "crab-robot",
+   "name": "Crab robot",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Crab robot\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A crab-shaped robot mech with a boxy red body, round lights, three pairs of legs and two large claws",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_hAsw5LdcFW3i4Qk7PaM3hzCa/output.glb?download=true",
+     "megabytes": 2.7,
+     "triangles": 79382
+    }
+   ]
+  },
+  {
+   "slug": "white-armor-robot",
+   "name": "White armor robot",
+   "category": "Characters",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"White armor robot\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "Futuristic humanoid robot with white armor, orange accents, and articulated limbs",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_m5m8J3kiRByxSE2uoDjGpYPR/output.glb?download=true",
+     "megabytes": 1.9,
+     "triangles": 19880
+    }
+   ]
+  },
+  {
+   "slug": "blue-minotaur",
+   "name": "Blue minotaur",
+   "category": "Creatures",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Blue minotaur\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A cartoonish blue and tan minotaur with large horns, tusks, and a muscular build stands confidently, wrapped in brown cloth bands, roaring with fierce determination.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_3dJsSjUpXHBpMX394X4ycyxQ/output.glb?download=true",
+     "megabytes": 10,
+     "triangles": 93222
+    }
+   ]
+  },
+  {
+   "slug": "friendly-green-dragon",
+   "name": "Friendly horned dragon",
+   "category": "Creatures",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Friendly horned dragon\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A friendly cartoon dragon with gray-green scales, orange spots, a pale belly, big cream horns and a long curled tail, crouching a little",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_BCGBN3ELfyFjyzHmaw8AyEq2/output.glb?download=true",
+     "megabytes": 6.3,
+     "triangles": 93862
+    }
+   ]
+  },
+  {
+   "slug": "stone-golem",
+   "name": "Stone golem",
+   "category": "Creatures",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Stone golem\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A hulking stone golem character with glowing turquoise cracks, sharp spikes, massive fists, and large curled horns stands menacingly. Its face displays a fierce, determined expression.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_ph17HT3aDNADawwLzJvkq1cC/output.glb?download=true",
+     "megabytes": 11,
+     "triangles": 95792
+    }
+   ]
+  },
+  {
+   "slug": "forest-beast",
+   "name": "Forest beast",
+   "category": "Creatures",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Forest beast\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A muscular cartoon creature with green fur, leafy mane, and two curved horns stands confidently with clawed hands, pointed ears, and determined expression, wearing leafy skirt.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_34z258e2QT2KFDTtensRDfUg/output.glb?download=true",
+     "megabytes": 10.9,
+     "triangles": 93002
+    }
+   ]
+  },
+  {
+   "slug": "mushroom-rock-monster",
+   "name": "Mushroom rock monster",
+   "category": "Creatures",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Mushroom rock monster\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A muscular cartoon monster with glowing orange eyes, rocky skin covered in blue fungi clusters, large hands, and a fierce expression, wears tattered tribal clothing and wristbands.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_FPDPFBg2Qdp8XVCHkXAwXPgY/output.glb?download=true",
+     "megabytes": 6.7,
+     "triangles": 92582
+    }
+   ]
+  },
+  {
+   "slug": "orange-lizard-fighter",
+   "name": "Orange spiked brute",
+   "category": "Creatures",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Orange spiked brute\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A muscular cartoon brute with orange skin, a spiked brown shoulder guard, big leather gloves and gray trousers, standing wide with fists ready",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_5udU1YeCbz88bqitZqh9eaqj/output.glb?download=true",
+     "megabytes": 9.7,
+     "triangles": 93582
+    }
+   ]
+  },
+  {
+   "slug": "red-horned-bird",
+   "name": "Red horned bird",
+   "category": "Creatures",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Red horned bird\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A stylized cartoon bird with bright red feathers, large orange eyes, a beige beak, and multiple horn-like projections on its head.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_1AkDv3PPnoifejY5SasRRnL8/output.glb?download=true",
+     "megabytes": 1.7,
+     "triangles": 10582
+    }
+   ]
+  },
+  {
+   "slug": "amethyst-golem",
+   "name": "Amethyst golem",
+   "category": "Creatures",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Amethyst golem\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A stylized crystal golem construct with jagged amethyst shards forming its torso and glowing violet core, fantasy game creature style, standing pose, no floating shards, no background elements.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_agPH8VS5dTrfFqF8RTcNz9Xg/output.glb?download=true",
+     "megabytes": 24.8,
+     "triangles": 29376
+    }
+   ]
+  },
+  {
+   "slug": "crystal-phoenix",
+   "name": "Crystal phoenix",
+   "category": "Creatures",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Crystal phoenix\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A stylized crystalline phoenix mid-transformation, its wings formed from sharp faceted glass-like shards in fiery orange and gold, low-poly fantasy creature art, dynamic wings-spread pose, no background elements, no text.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_w9w66fsAw4ou2PEUSWZeoaLV/output.glb?download=true",
+     "megabytes": 8.3,
+     "triangles": 825
+    }
+   ]
+  },
+  {
+   "slug": "fox-mascot",
+   "name": "Fox mascot",
+   "category": "Animals",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Fox mascot\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A cel-shaded cartoon fox mascot with oversized ears and a fluffy striped tail, standing in a neutral A-pose, vibrant orange and cream fur, game-ready character style, no background elements.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_Vt5PsLJN1FCMz5hHJ9AEb566/output.glb?download=true",
+     "megabytes": 5.6,
+     "triangles": 45976
+    }
+   ]
+  },
+  {
+   "slug": "happy-tree-frog",
+   "name": "Happy tree frog",
+   "category": "Animals",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Happy tree frog\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A cheerful cartoon frog with bright orange eyes, green spotted skin, a white belly, and large orange webbed fingers and toes stands smiling.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_1HEvULBZRruNJUjkdTjcqDX9/output.glb?download=true",
+     "megabytes": 3.8,
+     "triangles": 34998
+    }
+   ]
+  },
+  {
+   "slug": "sleeping-fox",
+   "name": "Sleeping fox",
+   "category": "Animals",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Sleeping fox\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A low-poly red fox curled up asleep, its white-tipped tail wrapped around its body.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/a87b5b04e048c8f0/1959a391b543aa3f.glb?download=true",
+     "megabytes": 0.1,
+     "triangles": 1624
+    }
+   ]
+  },
+  {
+   "slug": "fox-spirit",
+   "name": "Fox spirit",
+   "category": "Animals",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Fox spirit\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A low-poly stylized fox spirit with faceted geometric fur patches in autumn orange and cream, sitting upright, minimalist game-art aesthetic, no background elements, no text.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_m3eUrLDbmC53sdSaGu6pjVEt/output.glb?download=true",
+     "megabytes": 4.8,
+     "triangles": 361
+    }
+   ]
+  },
+  {
+   "slug": "breaching-whale",
+   "name": "Breaching whale",
+   "category": "Animals",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Breaching whale\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A low-poly stylized whale breaching with faceted geometric water splash frozen around its body, deep blue and white palette, minimalist geometric sculpture style, no base, no background elements.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_Hq76YmfqtbbD6rmHiKx3Sypy/output.glb?download=true",
+     "megabytes": 4.8,
+     "triangles": 520
+    }
+   ]
+  },
+  {
+   "slug": "porcelain-horse-head",
+   "name": "Porcelain horse head",
+   "category": "Animals",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Porcelain horse head\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A stylized horse head sculpture combines glossy porcelain with intricate blue floral patterns and metallic accents, evoking the appearance of fine china with a modern twist.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_oR3h4jBzwzMxCohkQYf8GFEX/output.glb?download=true",
+     "megabytes": 12.5,
+     "triangles": 198529
+    }
+   ]
+  },
+  {
+   "slug": "chibi-fox-figurine",
+   "name": "Chibi fox figurine",
+   "category": "Animals",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Chibi fox figurine\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "Cute chibi fox figurine, oversized fluffy tail, hand-painted toy aesthetic.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_cPzUEPqKjyz1RvGhWodJygJL/output.glb?download=true",
+     "megabytes": 3.7,
+     "triangles": 19862
+    }
+   ]
+  },
+  {
+   "slug": "drill-press",
+   "name": "Drill press",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Drill press\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A benchtop drill press in dark green enamel and brushed steel, with a belt cover, a three-spoke feed handle, a slotted table, a column, a bolted base and a small red stop button",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/0e37967bf4aff42f/d1c575ce5d2410ae.glb?download=true",
+     "megabytes": 1.1,
+     "triangles": 46138
+    }
+   ]
+  },
+  {
+   "slug": "red-treasure-chest",
+   "name": "Red treasure chest",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Red treasure chest\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A bright red treasure chest with a curved lid and white handle, decorated with a blue gemstone clasp, sits closed on a plain white background.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_4HvXzgYcWfE5WaT1FcK9R1ZQ/output.glb?download=true",
+     "megabytes": 3.9,
+     "triangles": 36506
+    }
+   ]
+  },
+  {
+   "slug": "cracked-jug",
+   "name": "Cracked jug",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Cracked jug\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A brown ceramic jug with a single handle shows extensive surface cracks and chipped paint, indicating significant age and wear against a white background.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_PAx6uacEaqwweu7YbWn5ZRgn/output.glb?download=true",
+     "megabytes": 11,
+     "triangles": 91654
+    }
+   ]
+  },
+  {
+   "slug": "oni-mask",
+   "name": "Oni mask",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Oni mask\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A detailed oni mask with large horns, ornate gold patterns, sharp fangs, and a fierce expression.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_Bip8eqkvnXgkUbe7Zqc6Jopd/output.glb?download=true",
+     "megabytes": 1.6,
+     "triangles": 12558
+    }
+   ]
+  },
+  {
+   "slug": "blue-armor-chest-plate",
+   "name": "Blue armor chest plate",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Blue armor chest plate\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A glossy blue and orange armored chest plate features geometric accents and raised circular details, with a high collar and reinforced sections at the shoulders and waist, set against a plain dark background.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_iRSx33rjKDtkZrfH1vYdRuKG/output.glb?download=true",
+     "megabytes": 13.5,
+     "triangles": 197569
+    }
+   ]
+  },
+  {
+   "slug": "green-backpack",
+   "name": "Green backpack",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Green backpack\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A green backpack featuring a large front flap, bright orange straps, a front pocket with buckles, and white accents, stands upright against a plain background.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_E7EKyDSaYKccue1twPF7KkjF/output.glb?download=true",
+     "megabytes": 9.8,
+     "triangles": 102504
+    }
+   ]
+  },
+  {
+   "slug": "wooden-barrel",
+   "name": "Wooden barrel",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Wooden barrel\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A large wooden barrel reinforced with dark metal bands stands upright, showing textured wood grain and knots, isolated against a clean, plain white background scene.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_32YByDGjPViGn8xZj9ZxFNMP/output.glb?download=true",
+     "megabytes": 9.7,
+     "triangles": 87596
+    }
+   ]
+  },
+  {
+   "slug": "wooden-chess-pieces",
+   "name": "Wooden chess pieces",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Wooden chess pieces\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A small group of polished mahogany chess kings in different sizes, each with a crown top and a beveled base",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_k5JnnWQ1tXRTNcAnjKW184FG/output.glb?download=true",
+     "megabytes": 17.4,
+     "triangles": 337586
+    }
+   ]
+  },
+  {
+   "slug": "retro-gauge-machine",
+   "name": "Retro gauge machine",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Retro gauge machine\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A red, weathered mechanical device featuring a large central gauge, brass dials, various buttons, and warning icons, suggesting vintage industrial or scientific instrumentation functionality.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_59mhA9cbRcn7R4aWzc4AeEBw/output.glb?download=true",
+     "megabytes": 15,
+     "triangles": 95394
+    }
+   ]
+  },
+  {
+   "slug": "rusty-lantern",
+   "name": "Rusty lantern",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Rusty lantern\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A rusty metal lantern with a cracked glass enclosure stands upright, showing visible age and wear, featuring a small handle looped at the top center.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_fKt7GfxXBazxCJDuukgANgja/output.glb?download=true",
+     "megabytes": 5.2,
+     "triangles": 38155
+    }
+   ]
+  },
+  {
+   "slug": "hiking-boot",
+   "name": "Hiking boot",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Hiking boot\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A single well-used brown leather hiking boot, upright, with brass lace hooks, dark woven laces, a padded ankle collar and a thick rubber tread",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/d53af1d69a7df48e/b617bf376be6deca.glb?download=true",
+     "megabytes": 4.9,
+     "triangles": 57330
+    }
+   ]
+  },
+  {
+   "slug": "brass-diving-helmet",
+   "name": "Brass diving helmet",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Brass diving helmet\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A vintage brass diving helmet, riveted brass, thick glass viewports",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_nh37tCDxsPyHehPkHPvxPmbb/output.glb?download=true",
+     "megabytes": 22.7,
+     "triangles": 107252
+    }
+   ]
+  },
+  {
+   "slug": "perfume-bottle",
+   "name": "Perfume bottle",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Perfume bottle\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "An elegant smoked-glass perfume bottle, half full of amber liquid, with a brushed-gold spray nozzle and a separate black cap beside it.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/cdb6c782c1b244ce/a2bd370278c58592.glb?download=true",
+     "megabytes": 0.4,
+     "triangles": 17120
+    }
+   ]
+  },
+  {
+   "slug": "clockwork-moth-music-box",
+   "name": "Clockwork moth music box",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Clockwork moth music box\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "An open walnut music box with a delicate brass clockwork moth above a midnight blue velvet lining and a crescent moon inlaid in the lid",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/3083c16d5eb2653a/872d9ee727fb3043.glb?download=true",
+     "megabytes": 7.8,
+     "triangles": 117848
+    }
+   ]
+  },
+  {
+   "slug": "lace-up-boots",
+   "name": "Lace-up boots",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Lace-up boots\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "Brown leather lace-up boots with rugged black rubber soles, featuring multiple eyelets and hooks, shown side by side on a plain white background.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_KQpgKRbiek6iepqLr4w6upkh/output.glb?download=true",
+     "megabytes": 10.8,
+     "triangles": 98042
+    }
+   ]
+  },
+  {
+   "slug": "rusty-helmet",
+   "name": "Rusty helmet",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Rusty helmet\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "Rusty, weathered metal helmet with a narrow rectangular visor, scattered rivets, and mechanical circular attachments on each side, displayed against a solid white background overall.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_3byiM2psGAePWRkEHdPBCQJm/output.glb?download=true",
+     "megabytes": 4.4,
+     "triangles": 36566
+    }
+   ]
+  },
+  {
+   "slug": "sci-fi-door",
+   "name": "Sci-fi door",
+   "category": "Props & toys",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Sci-fi door\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A heavy square sci-fi metal door with a round hatch in the middle, thick bolts and panel lines",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_CDLaBHovDdLeKXQf7P1GawGV/output.glb?download=true",
+     "megabytes": 18.6,
+     "triangles": 231256
+    }
+   ]
+  },
+  {
+   "slug": "robot-espresso-machine",
+   "name": "Robot espresso machine",
+   "category": "Home & desk",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Robot espresso machine\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A charming countertop espresso machine shaped like a squat little robot. Cream enamel body, copper boiler, two round pressure-gauge eyes, a steam-wand arm and a removable dark-green cup beneath the coffee spout. Compact, believable product design with a finished back.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/fcf5aeaad49680cd/af78a3b5b99010b1.glb?download=true",
+     "megabytes": 0.7,
+     "triangles": 31432
+    }
+   ]
+  },
+  {
+   "slug": "bed-with-a-plant",
+   "name": "Low platform bed",
+   "category": "Home & desk",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Low platform bed\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A low wooden platform bed with white bedding, a folded blanket and two pillows",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_1f5NR1zs95ZjkjAK9yWpVzzt/output.glb?download=true",
+     "megabytes": 1.3,
+     "triangles": 12716
+    }
+   ]
+  },
+  {
+   "slug": "brass-side-table",
+   "name": "Brass side table",
+   "category": "Home & desk",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Brass side table\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A mid-century side table with a round reddish wooden top and three tapered legs with brass tips",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_7mrASsNgxXqFYGdSfZm4xVZS/output.glb?download=true",
+     "megabytes": 0.2,
+     "triangles": 3872
+    }
+   ]
+  },
+  {
+   "slug": "plywood-dining-chair",
+   "name": "Plywood dining chair",
+   "category": "Home & desk",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Plywood dining chair\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A stackable molded plywood dining chair with a black steel frame.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/c7680524a86061e3/301483aad305c1f4.glb?download=true",
+     "megabytes": 1.7,
+     "triangles": 29280
+    }
+   ]
+  },
+  {
+   "slug": "bookshop-bicycle",
+   "name": "Bookshop bicycle",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Bookshop bicycle\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A bicycle towing a tiny teal wooden bookshop, parked with its counter open. Include a striped awning, bookshelves, a ladder and a reading lamp.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/f5e095fbb0749c92/603463c2fc622fed.glb?download=true",
+     "megabytes": 9.1,
+     "triangles": 140470
+    }
+   ]
+  },
+  {
+   "slug": "happy-food-truck",
+   "name": "Happy food truck",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Happy food truck\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A cartoon-style toy food truck with a friendly face",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_QJU6sVzUqcAmReiisKB2nh18/output.glb?download=true",
+     "megabytes": 1.2,
+     "triangles": 50917
+    }
+   ]
+  },
+  {
+   "slug": "scout-rover-drone",
+   "name": "Scout rover drone",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Scout rover drone\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A compact all-terrain scout drone, matte gray and orange chassis, rugged tires",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_BS4GzCyvKhEUwB2mBYvNNzBm/output.glb?download=true",
+     "megabytes": 2.7,
+     "triangles": 18837
+    }
+   ]
+  },
+  {
+   "slug": "yellow-excavator",
+   "name": "Yellow excavator",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Yellow excavator\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A compact yellow tracked excavator with an open operator canopy, black rubber tracks, a gray bucket and visible hydraulic cylinders",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/8465dbaf53c924ad/f7b241763dbf6295.glb?download=true",
+     "megabytes": 7.1,
+     "triangles": 173508
+    }
+   ]
+  },
+  {
+   "slug": "lunar-delivery-rover",
+   "name": "Lunar delivery rover",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Lunar delivery rover\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A six-wheeled lunar delivery rover with independent suspension, a cargo rack, solar panels and a folded robotic arm.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/68c3c52642df2aa6/cbabdf12df7321a8.glb?download=true",
+     "megabytes": 6.3,
+     "triangles": 128182
+    }
+   ]
+  },
+  {
+   "slug": "fishing-trawler",
+   "name": "Fishing trawler",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Fishing trawler\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A small weathered fishing trawler with a wheelhouse, nets on deck and rust along the hull",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/c908eeca2605ca5a/d646af767b201652.glb?download=true",
+     "megabytes": 2.3,
+     "triangles": 39962
+    }
+   ]
+  },
+  {
+   "slug": "orange-spacecraft",
+   "name": "Orange spacecraft",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Orange spacecraft\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A small, futuristic orange and gray spacecraft features a streamlined cockpit, compact wings, and a large rear engine, positioned on a flat, neutral gray background.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_AFJ7WNJT3rSULDLBwTXmqD7U/output.glb?download=true",
+     "megabytes": 24.5,
+     "triangles": 594003
+    }
+   ]
+  },
+  {
+   "slug": "ivory-space-battleship",
+   "name": "Ivory space battleship",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Ivory space battleship\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A spine-truss sci-fi battleship model, ivory and bronze hull plating",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_uKgWMW27HVuHYKfb21S9pP1V/output.glb?download=true",
+     "megabytes": 11.4,
+     "triangles": 153324
+    }
+   ]
+  },
+  {
+   "slug": "flying-taxi",
+   "name": "Flying taxi",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Flying taxi\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A stylized, hovering scifi yellow flying taxi/car — checkered trim, glowing digital signage, floating stabilizer pods, colorful quilted interior seats.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_u897f138f1LAMV3mZPMjk3Pe/output.glb?download=true",
+     "megabytes": 10.4,
+     "triangles": 405582
+    }
+   ]
+  },
+  {
+   "slug": "yellow-biplane",
+   "name": "Yellow biplane",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Yellow biplane\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A toy biplane featuring a shiny yellow body, beige wings, large red spinning propeller, and bright wheels is positioned on a clean white background surface.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_2JyfafRi9o7tL3wXKDgM6zXN/output.glb?download=true",
+     "megabytes": 9.7,
+     "triangles": 95156
+    }
+   ]
+  },
+  {
+   "slug": "wooden-cart",
+   "name": "Wooden cart",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Wooden cart\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A wooden cart with four large spoked wheels and sturdy planks stands empty. Slatted wooden sides and front suggest it could transport goods or livestock safely.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_RZHxdhSvY2XAuB2NdNpKvnRx/output.glb?download=true",
+     "megabytes": 11.6,
+     "triangles": 101382
+    }
+   ]
+  },
+  {
+   "slug": "pirate-ship",
+   "name": "Pirate ship",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Pirate ship\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "An imposing pirate ship with three masts, pale sails and a high wooden stern",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_GZMGsnVMMneNe3HdyDrvZBKg/output.glb?download=true",
+     "megabytes": 9.2,
+     "triangles": 39345
+    }
+   ]
+  },
+  {
+   "slug": "old-green-tractor",
+   "name": "Old rusty tractor",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Old rusty tractor\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "An old farm tractor with worn pale paint, orange rust patches, two exhaust pipes and large black rear tires",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_McwysF1Sse9R9nYCtWyzNzjx/output.glb?download=true",
+     "megabytes": 5.5,
+     "triangles": 40998
+    }
+   ]
+  },
+  {
+   "slug": "metal-toy-spacecraft",
+   "name": "Metal toy spacecraft",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Metal toy spacecraft\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A metal toy spacecraft with a pointed teal cockpit, two wide swept wings and landing legs",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_JKcskxLeqTyfGu1Sxw1wC351/output.glb?download=true",
+     "megabytes": 5.9,
+     "triangles": 99284
+    }
+   ]
+  },
+  {
+   "slug": "exploration-rover",
+   "name": "Exploration rover",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Exploration rover\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A chunky exploration rover with four big wheels, a dark glass dome, round headlamps and red boxes on the roof",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_8fE7j1P9qfDgJGhHSxgVZkiM/output.glb?download=true",
+     "megabytes": 20.6,
+     "triangles": 409356
+    }
+   ]
+  },
+  {
+   "slug": "pirate-ship-battle",
+   "name": "Pirate ship battle",
+   "category": "Vehicles",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Pirate ship battle\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "Two miniature pirate ships in combat on a resin ocean diorama base",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_n8W3tXBB9yLQuUEb82YrQNYS/output.glb?download=true",
+     "megabytes": 17.7,
+     "triangles": 169879
+    }
+   ]
+  },
+  {
+   "slug": "cliff-observatory",
+   "name": "Cliff observatory",
+   "category": "Buildings & scenes",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Cliff observatory\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A cutaway astronomer's home and observatory built into a limestone cliff. Furnished interior, spiral staircase and a bridge to a terrace.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/f4c74f806957e941/5a8d56195aecf2d2.glb?download=true",
+     "megabytes": 14.5,
+     "triangles": 212358
+    }
+   ]
+  },
+  {
+   "slug": "japanese-pagoda",
+   "name": "Japanese pagoda",
+   "category": "Buildings & scenes",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Japanese pagoda\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A five-story red-and-black Japanese pagoda with glowing paper lanterns, a tall finial spire, and dark tiled roofs",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_XqN3xcmNEvTrfCQPF6mrBEZj/output.glb?download=true",
+     "megabytes": 2.8,
+     "triangles": 24852
+    }
+   ]
+  },
+  {
+   "slug": "snowy-mountain-peak",
+   "name": "Snowy mountain peak",
+   "category": "Buildings & scenes",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Snowy mountain peak\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A low-poly stylized mountain peak diorama with faceted snow caps and angular rock strata, cool violet and white palette, minimalist geometric art style, no base plate, no background elements.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_C5PMkQ13mwg9UrEkfCRp6jCP/output.glb?download=true",
+     "megabytes": 5.3,
+     "triangles": 306
+    }
+   ]
+  },
+  {
+   "slug": "fantasy-village",
+   "name": "Fantasy village",
+   "category": "Buildings & scenes",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Fantasy village\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A small fantasy village of timber houses with straw-colored roofs on a round island of rock",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_X9VavHonWmEtxCWdoqmEpPrb/output.glb?download=true",
+     "megabytes": 10.7,
+     "triangles": 20496
+    }
+   ]
+  },
+  {
+   "slug": "sci-fi-city-block",
+   "name": "Sci-fi city block",
+   "category": "Buildings & scenes",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Sci-fi city block\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A dark sci-fi city block on a square tile, with towers at the corners, walkways and small lit windows",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_5LU7oZ7W2VHAvPMF1oTEBcZg/output.glb?download=true",
+     "megabytes": 11.3,
+     "triangles": 122924
+    }
+   ]
+  },
+  {
+   "slug": "stone-furnace",
+   "name": "Stone furnace",
+   "category": "Buildings & scenes",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Stone furnace\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A round stone furnace structure with glowing orange circular windows, cracked dome roof, arched entrance, stacked rocks at the base, isolated on a white background.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_fduM1CFje1opNrQcpjWZXQDs/output.glb?download=true",
+     "megabytes": 11,
+     "triangles": 90622
+    }
+   ]
+  },
+  {
+   "slug": "log-cabin",
+   "name": "Log cabin",
+   "category": "Buildings & scenes",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Log cabin\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A rustic log cabin with a stone chimney, a covered porch, a lantern and a small wooden fence",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/16db549c5e5dfa8c/8d93ab8218b0f1e9.glb?download=true",
+     "megabytes": 14.6,
+     "triangles": 242460
+    }
+   ]
+  },
+  {
+   "slug": "stone-well",
+   "name": "Stone well",
+   "category": "Buildings & scenes",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Stone well\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A stone water well with a wooden roof, pulley system, and bucket perched on the edge. Three flat stones lie on the circular stone rim.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_9p84PJEb3SqR6SqvuMKWX1m1/output.glb?download=true",
+     "megabytes": 11.9,
+     "triangles": 96950
+    }
+   ]
+  },
+  {
+   "slug": "medieval-village-lane",
+   "name": "Medieval village lane",
+   "category": "Buildings & scenes",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Medieval village lane\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A stylized medieval village: cobblestone lane between half-timbered houses with blue/orange roofs, a central tower, lanterns, barrels, and flowering grass, clean cartoon-fantasy game art.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_KKZG9DFNtXRLw8Qp7PWoUKUC/output.glb?download=true",
+     "megabytes": 6.8,
+     "triangles": 22056
+    }
+   ]
+  },
+  {
+   "slug": "arched-wooden-door",
+   "name": "Arched wooden door",
+   "category": "Buildings & scenes",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Arched wooden door\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A wooden arched door with iron hinges and a handle is set in a stone frame, featuring two stone steps and surrounded by gray bricks.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_GN2PtfF8pL61mgLoYHPMs2Ns/output.glb?download=true",
+     "megabytes": 13.7,
+     "triangles": 195392
+    }
+   ]
+  },
+  {
+   "slug": "storybook-village",
+   "name": "Storybook village",
+   "category": "Buildings & scenes",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Storybook village\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "An open storybook page transforming into a low-poly 3D fantasy village: a hilltop castle, windmill, river with waterfall, farms, sheep, and cottages.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_N96j6kkqVxkLs8FKNPsMMPj5/output.glb?download=true",
+     "megabytes": 3.6,
+     "triangles": 43051
+    }
+   ]
+  },
+  {
+   "slug": "heron-fountain",
+   "name": "Heron fountain",
+   "category": "Buildings & scenes",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Heron fountain\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "An ornate clockwork heron fountain in an octagonal stone basin, with overlapping copper feathers, visible brass gears and water pouring from its beak",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/011b2d2d9a98b575/803b8f6559e89b59.glb?download=true",
+     "megabytes": 7.7,
+     "triangles": 242316
+    }
+   ]
+  },
+  {
+   "slug": "industrial-plant",
+   "name": "Industrial plant",
+   "category": "Buildings & scenes",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Industrial plant\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A pale industrial building with red roofs, a tower and a row of round storage tanks",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_j69T8oBpnATHCfYAAaa9tHQm/output.glb?download=true",
+     "megabytes": 2.5,
+     "triangles": 18844
+    }
+   ]
+  },
+  {
+   "slug": "potted-cactus",
+   "name": "Potted cactus",
+   "category": "Plants & nature",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Potted cactus\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A cartoon cactus with a pink flower in a clay pot.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/ad02587cc65da156/f07ca6f5eea265f5.glb?download=true",
+     "megabytes": 1,
+     "triangles": 49344
+    }
+   ]
+  },
+  {
+   "slug": "low-poly-succulent",
+   "name": "Low-poly succulent",
+   "category": "Plants & nature",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Low-poly succulent\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A low-poly stylized succulent plant in a terracotta pot, faceted geometric leaves in soft green and blue-grey tones, minimalist game-art aesthetic, no background elements, no text.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_38H2VuMiXnBwPFj7p5WbE48k/output.glb?download=true",
+     "megabytes": 4,
+     "triangles": 407
+    }
+   ]
+  },
+  {
+   "slug": "lotus-flower",
+   "name": "Lotus flower",
+   "category": "Plants & nature",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Lotus flower\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A stylized lotus flower with layered pink and magenta petals radiates outward, featuring a soft yellow glow at the center, isolated on a white background.",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_5bWaohqRaMqDBDWqpxQetq7z/output.glb?download=true",
+     "megabytes": 8.1,
+     "triangles": 94460
+    }
+   ]
+  },
+  {
+   "slug": "low-poly-tree",
+   "name": "Low-poly tree",
+   "category": "Plants & nature",
+   "author": "Scenario",
+   "license": "CC-BY-4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "\"Low-poly tree\" by Scenario, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), from the Scenario 3D Collection",
+   "aiGenerated": true,
+   "prompt": "A low-poly tree with a thick brown trunk, visible roots and round bright green clumps of leaves",
+   "page": null,
+   "hosted": false,
+   "files": [
+    {
+     "format": "glb",
+     "url": "https://huggingface.co/datasets/scenario-labs/3d-collection/resolve/main/assets/scenario_asset_ekQ2PvPCexGHYGEP6pQU4N47/output.glb?download=true",
+     "megabytes": 0.2,
+     "triangles": 998
+    }
+   ]
+  }
+ ]
+}
