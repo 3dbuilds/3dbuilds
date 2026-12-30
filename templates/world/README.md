@@ -12,13 +12,13 @@ For people with an idea for a place who have never made a 3D game, and for devel
 
 ## Start
 
-Open Claude Code or Codex in an empty folder and say:
+Open your AI coding app (Claude Code, Codex or another one that can change files) in an empty folder and say:
 
 > Read https://github.com/3dbuilds/3dbuilds/blob/main/templates/world/START.md and help me make a 3D game about a place.
 
 Your assistant fetches only this folder, shows you the sample, and asks which place you would like people to walk through. Answer in your own language.
 
-You need [Git](https://git-scm.com) and [Node.js](https://nodejs.org) 24 or newer. [Blender](https://www.blender.org) is needed later, for the models. All three are free.
+You need [Git](https://git-scm.com) and [Node.js](https://nodejs.org) 22.12 or newer. [Blender](https://www.blender.org) is needed later, for the models. All three are free.
 
 ## How it goes
 

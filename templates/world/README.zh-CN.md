@@ -12,13 +12,13 @@
 
 ## 开始
 
-在一个空文件夹里打开 Claude Code 或 Codex，对它说：
+在一个空文件夹里打开你的 AI 编程工具（Claude Code、Codex，或其他能改文件的工具），对它说：
 
 > 读 https://github.com/3dbuilds/3dbuilds/blob/main/templates/world/START.md，带我做一个关于某个地方的 3D 游戏。
 
 它只会取下这一个文件夹，先给你看示例，再问你想让大家走进哪个地方。用中文回答就行。
 
-电脑上要有 [Git](https://git-scm.com) 和 [Node.js](https://nodejs.org) 24 或更新的版本。后面做模型时还要用 [Blender](https://www.blender.org)。三个都免费。
+电脑上要有 [Git](https://git-scm.com) 和 [Node.js](https://nodejs.org) 22.12 或更新的版本。后面做模型时还要用 [Blender](https://www.blender.org)。三个都免费。
 
 ## 过程
 

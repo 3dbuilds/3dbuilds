@@ -43,7 +43,7 @@ Otherwise, in the user's language:
 
 ## Step 0. Get ready
 
-- Check for Git and Node.js 24 or newer. Blender is needed from step 5. Install nothing without asking.
+- Check for Git and Node.js 22.12 or newer. Blender is needed from step 5. Install nothing without asking.
 - Run the sample game so that the user sees something moving at once: `node template/dev.mjs --sample`. The first time it gets two free packages (three and vite) from npm into this folder, so say that before you run it. It opens the browser; stop it with Ctrl+C.
 - The game gets a folder of its own, not a copy of the whole repository. If this file is still inside a copy of 3dbuilds (the folder is called `templates/world`), or the user only has the link, take the newest tag that starts with `world-v`, then copy only this folder out:
 
