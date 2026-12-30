@@ -4,6 +4,12 @@ What each version changes for the player, and what your own `game/` needs for it
 
 The list begins at 0.1.0-dev.73. If your game is older, read all of it and play the game once from start to end after the upgrade.
 
+## 0.1.1
+
+**For the player:** nothing changes.
+
+**In `game/`:** nothing is needed. On a Mac, the automatic checks now start a temporary copy of your own Chrome or Edge first and delete it afterwards; yours can be opened meanwhile, and the checks also work while the screen is off. A test browser of Playwright or Puppeteer is taken only where there is no other. `CHROME=/path/to/browser` still picks one. The guides now name the same Node.js version as `package.json`: 22.12 or newer.
+
 ## 0.1.0-dev.144
 
 **For the player:** nothing one sees. The walking sample is lighter to draw in high quality: its grass is as thick as before, only the blades far off are simpler.

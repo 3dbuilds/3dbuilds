@@ -1,5 +1,5 @@
 // Opens a page in the Chrome, Edge or Chromium that is already on this computer, without a window, and plays it with real key presses and touches.
-// Used by try.mjs. Nothing to install. On a Mac a test browser of Playwright or Puppeteer comes first, if there is one, so that the user's own Chrome is left alone; without one a temporary copy of theirs is started. CHROME=/path/to/browser picks another one, CHROME_FLAGS adds flags.
+// Used by try.mjs. Nothing to install. On a Mac a temporary copy of the user's own browser is started, so that theirs still opens; a test browser of Playwright or Puppeteer only where there is no other. CHROME=/path/to/browser picks another one, CHROME_FLAGS adds flags.
 import { spawn, spawnSync } from 'node:child_process';
 import { existsSync, mkdtempSync, readdirSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -12,15 +12,15 @@ function testBrowsers(home) {
   const list = (d) => { try { return readdirSync(d); } catch { return []; } }; const kits = [[join(home, 'Library/Caches/ms-playwright'), /^chromium-(\d+)$/, 1194], [join(home, '.cache/puppeteer/chrome'), /^mac(?:_arm)?-(\d+)\./, 141]];
   return kits.flatMap(([dir, name, least]) => list(dir).map((d) => [d, Number(name.exec(d)?.[1])]).filter(([, n]) => n >= least).sort((a, b) => b[1] - a[1]).flatMap(([d]) => list(join(dir, d)).filter((f) => f.startsWith('chrome-mac')).flatMap((f) => ['Google Chrome for Testing', 'Chromium'].map((n) => join(dir, d, f, `${n}.app/Contents/MacOS/${n}`)))));
 }
-/** touch: for a phone. The test browser of version 148 sends touches inside a frame to the page around it (30 December 2026), Chrome 159 does not: there the user's own comes first, as a copy */
-export function findBrowser(touch = false) {
-  if (process.env.CHROME) { if (existsSync(process.env.CHROME)) return process.env.CHROME; throw new Error(`CHROME points to ${process.env.CHROME}, which does not exist.`); }
+/** `has`: which files are there, for the tests */
+export function findBrowser(has = existsSync) {
+  if (process.env.CHROME) { if (has(process.env.CHROME)) return process.env.CHROME; throw new Error(`CHROME points to ${process.env.CHROME}, which does not exist.`); }
   const { platform, env } = process; let places;
-  // On a Mac the system takes a hidden Chrome for the Chrome of the user: a click on its icon then goes to the one without a window. So one that is not theirs comes first.
-  if (platform === 'darwin') { const kits = testBrowsers(env.HOME || ''); const own = ['Google Chrome for Testing', 'Chromium', 'Google Chrome', 'Microsoft Edge'].flatMap((n) => ['/Applications', join(env.HOME || '', 'Applications')].map((d) => `${d}/${n}.app/Contents/MacOS/${n}`)); places = touch ? [...own.filter((f) => !/for Testing|Chromium/.test(f)), ...kits, ...own] : [...kits, ...own]; }
+  // On a Mac the user's own browser comes first, started from a copy (ownCopy). Test browsers (148 was tried) draw nothing while the screen is off, and send touches inside a frame to the page around it.
+  if (platform === 'darwin') places = [...['Google Chrome', 'Microsoft Edge', 'Chromium', 'Google Chrome for Testing'].flatMap((n) => ['/Applications', join(env.HOME || '', 'Applications')].map((d) => `${d}/${n}.app/Contents/MacOS/${n}`)), ...testBrowsers(env.HOME || '')];
   else if (platform === 'win32') places = ['PROGRAMFILES', 'PROGRAMFILES(X86)', 'LOCALAPPDATA'].filter((k) => env[k]).flatMap((k) => ['Google/Chrome/Application/chrome.exe', 'Microsoft/Edge/Application/msedge.exe'].map((p) => join(env[k], p)));
   else places = (env.PATH || '').split(delimiter).flatMap((d) => ['google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser', 'microsoft-edge'].map((n) => join(d, n)));
-  const found = places.find((p) => existsSync(p)); if (!found) throw new Error('This check needs Chrome, Edge or Chromium. None was found; CHROME=/path/to/it names one.'); return found;
+  const found = places.find((p) => has(p)); if (!found) throw new Error('This check needs Chrome, Edge or Chromium. None was found; CHROME=/path/to/it names one.'); return found;
 }
 
 /** On a Mac the user's own browser is started from a copy of it in `dir`, which goes with that folder: only then their icon still opens theirs while a check runs (tried 30 December 2026).
@@ -36,7 +36,7 @@ const PHONE = 'Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTM
 /** width, height: of the page itself, not of a window with its bars. phone: touch, a phone's screen, and a processor `slower` times slower. The game runs in a frame of another site; page() asks the page around it, game() the game. */
 export async function openBrowser({ width, height, phone = false, slower = 1 }) {
   const dir = mkdtempSync(join(tmpdir(), 'world-try-')); const extra = (process.env.CHROME_FLAGS || '').split(' ').filter(Boolean);
-  const child = spawn(ownCopy(findBrowser(phone), dir), ['--headless=new', '--remote-debugging-pipe', `--user-data-dir=${dir}`, '--no-first-run', '--no-default-browser-check', '--enable-unsafe-webgpu', '--mute-audio', '--use-mock-keychain', '--password-store=basic', '--disable-backgrounding-occluded-windows', '--disable-renderer-backgrounding', '--disable-background-timer-throttling', '--site-per-process', `--window-size=${width},${height}`, ...extra, 'about:blank'], { stdio: ['ignore', 'ignore', 'ignore', 'pipe', 'pipe'] });
+  const child = spawn(ownCopy(findBrowser(), dir), ['--headless=new', '--remote-debugging-pipe', `--user-data-dir=${dir}`, '--no-first-run', '--no-default-browser-check', '--enable-unsafe-webgpu', '--mute-audio', '--use-mock-keychain', '--password-store=basic', '--disable-backgrounding-occluded-windows', '--disable-renderer-backgrounding', '--disable-background-timer-throttling', '--site-per-process', `--window-size=${width},${height}`, ...extra, 'about:blank'], { stdio: ['ignore', 'ignore', 'ignore', 'pipe', 'pipe'] });
   let ws; const close = async () => { try { ws?.close(); } catch { /* gone already */ } const gone = new Promise((r) => { child.once('exit', r); }); if (child.exitCode === null && child.signalCode === null) { child.kill(); let t; const hard = new Promise((r) => { t = setTimeout(() => { child.kill('SIGKILL'); r(); }, 4000); }); await Promise.race([gone, hard]); clearTimeout(t); } child.stdio[4].destroy(); child.unref(); try { rmSync(dir, { recursive: true, force: true, maxRetries: 8, retryDelay: 200 }); } catch { /* the browser is still writing; it is a temporary folder */ } };
   try {
     // it is spoken to over two pipes, not over a port: when this program ends, however it ends, the pipes close and the browser goes with them

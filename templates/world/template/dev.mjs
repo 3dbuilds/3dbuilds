@@ -26,7 +26,7 @@ export function pick({ root = home, sample = false } = {}) {
 async function main() {
   const { values: v, positionals: [which] } = parseArgs({ allowPositionals: true, options: { sample: { type: 'boolean' }, build: { type: 'boolean' }, port: { type: 'string', default: '5180' }, 'no-open': { type: 'boolean' }, lan: { type: 'boolean' } } });
   const [major, minor] = process.versions.node.split('.').map(Number);
-  if (major < 22 || (major === 22 && minor < 12)) throw new Error(`This Node.js is too old (${process.versions.node}). Get version 24 or newer from https://nodejs.org`);
+  if (major < 22 || (major === 22 && minor < 12)) throw new Error(`This Node.js is too old (${process.versions.node}). Get version 22.12 or newer from https://nodejs.org`);
   const port = Number(v.port); if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error('--port needs a number between 1 and 65535');
   const folder = pick({ sample: v.sample && (which || true) });
   if (!['three', 'vite'].every((p) => existsSync(join(home, 'node_modules', p, 'package.json')))) {
