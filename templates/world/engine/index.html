@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>%BRAND.name%</title>
+<script>/* the loading picture belongs to the landmark: set before the first paint (style.css) */
+document.documentElement.dataset.place = new URLSearchParams(location.search).get('place') || '%START%';</script>
+<style>
+%COVERS%
+</style>
+<script>/* A file lost on a shaky connection: the style sheet is asked for again (the game without it is a bare picture with no controls),
+a lost script of our own means a fresh start of the page, twice at most and never once the walk has begun. */
+(() => {
+  let tries = 0; const KEY = '%KEYS.again%';
+  const again = () => { if (document.body?.classList.contains('playing')) return; let n = 9; try { n = +sessionStorage.getItem(KEY) || 0; sessionStorage.setItem(KEY, n + 1); } catch { /* no storage: no second start */ } if (n < 2) setTimeout(() => location.reload(), 1200); };
+  addEventListener('error', ({ target: el }) => {
+    if (el?.tagName === 'LINK' && el.rel === 'stylesheet' && tries < 5) {
+      const next = el.cloneNode(); next.href = `${el.href.split('?')[0]}?again=${tries += 1}`; setTimeout(() => el.replaceWith(next), 700 * tries);
+    } else if (el?.tagName === 'SCRIPT' && el.src.startsWith(location.origin)) again();
+  }, true);
+  addEventListener('vite:preloadError', again);
+  addEventListener('load', () => setTimeout(() => { try { sessionStorage.removeItem(KEY); } catch { /* fine */ } }, 60000));
+})();</script>
+<script>/* The page is written in English. For somebody who reads another language the words stay hidden until theirs are here (i18n/index.js), a second and a half at most, and the file with them is asked for at once */
+(() => {
+  const words = %WORDS%; const has = (l) => words.has.includes(l); let kept = null; try { kept = localStorage.getItem('%KEYS.lang%'); } catch { /* storage shut */ }
+  const asked = new URLSearchParams(location.search).get('lang'); const lang = has(asked) ? asked : has(kept) ? kept : (%OPENS%)(words, has, navigator.languages); if (lang === 'en') return;
+  const { classList } = document.documentElement; classList.add('wording'); setTimeout(() => classList.remove('wording'), 1500);
+  // they are here long before the program on a slow line: the loading picture takes them at once
+  const files = words.files[lang]; if (!files) return;
+  Promise.all(files.map((f) => import(f))).then((all) => { const said = Object.assign({}, ...all.map((m) => m.default)); const put = () => {
+    if (!document.getElementById('intro-title')) { setTimeout(put, 30); return; } if (document.documentElement.dataset.lang) return;      // the page is still coming; the program was quicker
+    document.documentElement.lang = lang === 'zh-tw' ? 'zh-Hant' : lang; for (const el of document.querySelectorAll('#loading [data-i18n]')) if (said[el.dataset.i18n]) el.textContent = said[el.dataset.i18n];
+    classList.remove('wording');
+  }; put(); }).catch(() => {});
+})();</script>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="dusk"></div>
+<div id="bars" aria-hidden="true"></div>
+<div id="hud">
+  <div id="objective"><svg id="compass" viewBox="-12 -12 24 24" aria-hidden="true"><circle r="10.5" fill="none" stroke="currentColor" stroke-width="1.2"/><g id="needle"><path d="M0 -8 L3 0 L0 2.2 L-3 0 Z" fill="#C8473A"/><path d="M0 8 L3 0 L0 2.2 L-3 0 Z" fill="currentColor" opacity=".55"/></g></svg><span id="objective-text"></span><span id="objective-dist"></span><span id="readout" aria-hidden="true"></span></div>
+  <div id="hint"></div>
+  <div id="card" class="onpaper" role="note"><div class="card-icon" id="card-icon"></div><div class="card-body"><p class="card-kicker" id="card-kicker"></p><h3 id="card-title"></h3><p id="card-text"></p></div></div>
+  <i id="touch" aria-hidden="true"></i>
+  <button id="press" type="button"><kbd>E</kbd><span id="press-text"></span></button>
+  <div id="banner"><span id="banner-text"></span></div>
+  <div id="stats"></div>
+  <div id="sounds">
+    <button type="button" id="menu-btn" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></button>
+    <button type="button" id="view-btn" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.8 12S6.2 6.2 12 6.2 21.2 12 21.2 12 17.8 17.8 12 17.8 2.8 12 2.8 12z"/><circle cx="12" cy="12" r="2.7"/></svg></button>
+    <button type="button" data-kind="music" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17.5V6l10-2v11.5"/><ellipse cx="6.6" cy="17.6" rx="2.5" ry="2"/><ellipse cx="16.6" cy="15.6" rx="2.5" ry="2"/><path class="off" d="M3.5 3.5l17 17" stroke-width="2.2"/></svg></button>
+    <button type="button" data-kind="fx" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.4L12 18.6V5.4L7.4 9.5z"/><g class="on"><path d="M15.2 9.4a3.8 3.8 0 0 1 0 5.2"/><path d="M17.8 6.9a7.4 7.4 0 0 1 0 10.2"/></g><path class="off" d="M15.6 9.6l4.8 4.8M20.4 9.6l-4.8 4.8"/></svg></button>
+  </div>
+  <div id="stick"><div id="stick-knob"></div></div>
+  <button id="photo-btn" type="button" data-i18n-title="hud.photo.title" title="Photo mode (P)" aria-label="Photo mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3.2l1.5-2h6.6l1.5 2H20a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.6" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
+  <button id="ride" type="button" aria-pressed="false" hidden>Board</button>
+  <button id="run" type="button" aria-pressed="false" data-i18n="hud.run" data-i18n-title="hud.run.title" title="Run (or hold Shift)">Run</button>
+</div>
+<div id="photo-bar"><span id="photo-tip" data-i18n="photo.tip">Drag to frame the shot</span><button id="shutter" type="button" data-i18n-title="photo.shutter" title="Take photo" aria-label="Take photo"></button><button id="photo-close" type="button" data-i18n="photo.close">Close</button></div>
+<div id="flash"></div>
+<div id="stamp"><div class="ring"><span class="park" data-i18n="stamp.park">%TEXT.stamp.park%</span><span class="name" data-i18n="stamp.name">%TEXT.stamp.name%</span><span id="stamp-date"></span></div><p data-i18n="stamp.caption">Passport stamped</p></div>
+<div id="cut" role="status"><p></p></div>
+<div id="ending"></div>
+<div id="loading"><div class="scene"><div class="lay bg"></div><div class="lay sky"><div class="strip"></div></div><div class="lay who"></div></div><div class="shade"></div><div class="lw"><p class="brand">%BRAND.name%</p><h1 data-i18n="place.landmark">%TEXT.place.landmark%</h1><p class="hand" data-i18n="place.title">%TEXT.place.title%</p><div class="bar" aria-hidden="true"><i id="bar-fill"></i></div><p id="loading-text" data-i18n="loading.preparing">Preparing the scene…</p></div></div>
+<div id="intro-title"><p class="hand" data-i18n="place.title">%TEXT.place.title%</p><h2 data-i18n="place.landmark">%TEXT.place.landmark%</h2><p data-i18n="intro.line">%TEXT.intro.line%</p></div>
+<p id="intro-line"></p>
+<p id="skip" data-i18n="intro.skip">Press any key to skip</p>
+<div id="keyhint"><span id="keyhint-keys"></span><span id="keyhint-text"></span></div>
+<div id="tasks" class="onpaper"><p class="hand" data-i18n="place.title">%TEXT.place.title%</p><h2 data-i18n="place.trail">%TEXT.place.trail%</h2><p class="intro" data-i18n="tasks.intro"></p><p class="goal"><span class="star">✦</span><span id="tasks-goal"></span><span id="tasks-dist"></span></p><p class="guide-note"><span class="star">✦</span><span data-i18n="tasks.guide"></span></p><p class="foot"><kbd>Tab</kbd> <span data-i18n="tasks.close">Close</span></p></div>
+<div id="pause" hidden>
+  <div class="ptop"><p class="pbrand">%BRAND.nameHtml%<span aria-hidden="true">✦</span></p><p class="ptitle" data-i18n="pause.title">Paused</p><p id="pause-where"></p></div>
+  <nav class="pmenu">
+    <button type="button" data-act="resume" data-i18n="menu.resume">Continue</button>
+    <button type="button" data-act="settings" data-i18n="menu.settings">Settings</button>
+    <button type="button" data-act="lang" id="pause-lang">Language</button>
+    <button type="button" data-act="full" id="pause-full" data-i18n="menu.full">Full screen</button>
+    <button type="button" data-act="reset" data-i18n="menu.reset">Restart the trail</button>
+    <a id="pause-map" style="display:none"></a>
+  </nav>
+  %CREDITS%
+  <section class="psettings" hidden>
+    <h3 data-i18n="settings.keys">Controls</h3>
+    <dl id="keys-list"></dl>
+    <h3 data-i18n="settings.sens">Mouse sensitivity</h3>
+    <input id="sens" type="range" min="0.4" max="2" step="0.1" value="1">
+    <h3 data-i18n="settings.sound">Sound</h3>
+    <label class="vol"><span data-i18n="settings.music">Music</span><input id="vol-music" type="range" min="0" max="1" step="0.05" value="0.55"></label>
+    <label class="vol"><span data-i18n="settings.fx">Effects</span><input id="vol-fx" type="range" min="0" max="1" step="0.05" value="0.8"></label>
+    <p style="display:none"><a id="account"></a></p>
+    <p class="support"><a href="https://3dbuilds.io" target="_blank" rel="noopener">Made with the 3dbuilds World template</a></p>
+  </section>
+  <section class="planguage" hidden>
+    <h3 data-i18n="settings.lang">Language</h3>
+    <p id="langs"></p>
+  </section>
+  <div id="pause-confirm" hidden><p data-i18n="menu.reset.confirm"></p><p id="pause-weather-label" data-i18n="menu.reset.weather" hidden></p><div id="pause-weather" hidden></div><div><button type="button" data-act="reset-yes" data-i18n="menu.reset.yes">Restart</button><button type="button" data-act="reset-no" class="ghost" data-i18n="menu.reset.no">Cancel</button></div></div>
+  <p class="pfoot"><kbd>Esc</kbd> <span data-i18n="menu.back">Back to the game</span></p>
+</div>
+<div id="consent" class="onpaper" hidden role="group" data-i18n-label="consent.label" aria-label="Visitor statistics"><p><span data-i18n="consent.text">Can we count your visit? Privacy-friendly stats (%BRAND.stats.name%).</span> <a href="%BRAND.privacy%" target="_blank" rel="noopener" data-i18n="consent.details">Details</a></p><div><button type="button" data-v="no" data-i18n="consent.no">No thanks</button><button type="button" data-v="yes" class="yes" data-i18n="consent.yes">OK</button></div></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "rocks": [
+    {"name": "mountainside", "tone": "#9C978C", "keep": 0.3, "triangles": [1700, 700, 240]},
+    {"name": "coastal_cliff_02", "tone": "#A29D92", "keep": 0.3, "triangles": [2400, 1000, 340]},
+    {"name": "rock_face_02", "tone": "#8A8476", "keep": 0.3, "triangles": [800, 300, 110]},
+    {"name": "namaqualand_boulder_03", "tone": "#A39D90", "keep": 0.1, "triangles": [420, 130, 60]},
+    {"name": "namaqualand_boulder_05", "tone": "#ACA698", "keep": 0.35, "triangles": [340, 110, 50]},
+    {"name": "boulder_01", "tone": "#A09A8E", "keep": 0.3, "triangles": [600, 200, 70]},
+    {"name": "rock_moss_set_02", "tone": "#8C877C", "keep": 0.25, "triangles": [130, 46, 24], "each": true}
+  ],
+  "grass": {"name": "grass_medium_02", "pick": [4, 3, 2, 4, 3, 2, 1], "tone": "#C4A86E"}
+}

@@ -1,0 +1,84 @@
+{
+  "$comment": "The only place where recommended services are named. Never put an affiliate link here: put the owner's own page about the service, which states the commission and then links on.",
+  "schema": 1,
+  "updated": "2026-12-30",
+  "maintainer": "3dbuilds",
+  "rules": {
+    "userServiceFirst": true,
+    "offerFreeOption": true,
+    "quoteBeforeSpending": true,
+    "discloseBeforeLink": true,
+    "keysInChatOrRepo": false
+  },
+  "needs": {
+    "image": {
+      "what": "Concept pictures and reference sheets",
+      "free": "CC0 or public-domain photos, or an image tool the user already has",
+      "default": "filmlune",
+      "alternatives": []
+    },
+    "video": {
+      "what": "Trailer clips (optional)",
+      "free": "Record the game itself",
+      "default": "filmlune",
+      "alternatives": []
+    },
+    "model3d": {
+      "what": "Single 3D objects or characters that are too hard to script (optional)",
+      "free": "Blender scripts, MakeHuman, Poly Haven, ambientCG and Kenney (all CC0)",
+      "default": "tripo",
+      "alternatives": []
+    },
+    "hosting": {
+      "what": "Putting the site online",
+      "free": "Local preview costs nothing; a static build can try the Cloudflare free plan",
+      "default": "cloudflare",
+      "alternatives": []
+    }
+  },
+  "providers": {
+    "filmlune": {
+      "name": "FilmLune",
+      "enabled": true,
+      "relationship": "own",
+      "disclosure": "FilmLune is made by the maintainer of this template.",
+      "officialUrl": "https://filmlune.com/mcp/?utm_source=3dbuilds&utm_medium=referral",
+      "ownerPage": null,
+      "connect": {
+        "type": "mcp",
+        "endpoint": "https://filmlune.com/api/mcp/",
+        "keyPage": "https://filmlune.com/account/api-keys/",
+        "auth": "browser",
+        "authFallback": "key",
+        "headers": { "X-FilmLune-Source": "3dbuilds" },
+        "clients": { "claude-code": "ok", "codex": "ok" },
+        "keyEnv": "FILMLUNE_MCP_KEY",
+        "quoteTool": "estimate_generation"
+      },
+      "notes": "The source label only counts sign-ups from this template; it does not change prices, credits or permissions. Keys are only for computers without a browser and expire after 30 days by default. Prices change: always quote with estimate_generation.",
+      "checked": "2026-12-23"
+    },
+    "tripo": {
+      "name": "Tripo",
+      "enabled": true,
+      "relationship": "none",
+      "disclosure": null,
+      "officialUrl": "https://www.tripo3d.ai/",
+      "ownerPage": null,
+      "connect": { "type": "web-cli-mcp", "keyEnv": "TRIPO_API_KEY" },
+      "notes": "Studio subscriptions and API credits are bought separately; quote the one in use. Do not use free-plan models in a published or commercial game; check the licence of the plan in use before generating.",
+      "checked": "2026-12-23"
+    },
+    "cloudflare": {
+      "name": "Cloudflare",
+      "enabled": true,
+      "relationship": "none",
+      "disclosure": null,
+      "officialUrl": "https://www.cloudflare.com/",
+      "ownerPage": null,
+      "connect": { "type": "cli", "keyEnv": null },
+      "notes": "Plans and limits change: read the current official pricing page before quoting.",
+      "checked": "2026-12-23"
+    }
+  }
+}

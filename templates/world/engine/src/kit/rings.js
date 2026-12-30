@@ -1,0 +1,5 @@
+// The far land lies in rings round the middle of the game: each ring a little further out than the last, so that the triangles stay the same size to the eye. No imports: the heights are measured with it too (in Node).
+/** centre: [x, z]; around: heights in one ring; from, to: metres of the first and the last ring; grow: how much further each one lies */
+export function rings({ centre, around = 1024, from = 860, to = 52000, grow = 1.031 }) { const radii = [from]; let r = from; while (r < to) { r *= grow; radii.push(Math.round(r)); } return { centre, around, radii, last: radii.at(-1) }; }
+/** All heights as the file holds them: quarters of a metre in 16 bit. relief(x, z) gives metres over the zero of the game */
+export function measure({ centre, around, radii }, relief) { const h = new Int16Array(around * radii.length); radii.forEach((r, j) => { for (let i = 0; i < around; i++) { const a = (i / around) * Math.PI * 2; h[j * around + i] = Math.round(relief(centre[0] + Math.sin(a) * r, centre[1] - Math.cos(a) * r) * 4); } }); return h; }

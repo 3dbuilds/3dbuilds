@@ -1,0 +1,12 @@
+/* the speed: beside the small map; on touch screens under it, left of the column of round buttons. Held sideways under that column */
+#dial { position: absolute; left: calc(max(18px, env(safe-area-inset-left)) + 164px); bottom: max(20px, env(safe-area-inset-bottom)); display: flex; align-items: baseline; gap: 5px;
+  color: var(--paper); text-shadow: 0 1px 3px rgba(30, 14, 4, .85), 0 0 12px rgba(30, 14, 4, .5); font-family: var(--book, Georgia, serif); pointer-events: none; opacity: 0; transition: opacity .3s; }
+#dial.show { opacity: 1; }
+#dial b { font-size: 30px; font-weight: 700; line-height: 1; min-width: 1.15em; text-align: right; font-variant-numeric: lining-nums tabular-nums; }
+#dial span { font-size: 14px; font-weight: 700; line-height: 1; opacity: .9; }
+body.touch #dial { left: auto; bottom: auto; right: calc(max(18px, env(safe-area-inset-right)) + 50px); top: calc(max(16px, env(safe-area-inset-top)) + 126px); flex-direction: column; align-items: flex-end; gap: 2px; }
+body.touch #dial b { font-size: 26px; }
+body.touch #dial span { font-size: 13px; }
+@media (max-height: 500px) { body.touch #dial { right: calc(max(18px, env(safe-area-inset-right)) + 122px); top: calc(max(16px, env(safe-area-inset-top)) + 142px); flex-direction: row; align-items: baseline; gap: 5px; } }
+@media (max-height: 350px) { body.touch #dial { right: calc(max(18px, env(safe-area-inset-right)) + 172px); top: calc(max(16px, env(safe-area-inset-top)) + 110px); } }          /* there the vehicle button stands under the column */
+body.talking #dial, body.touch:has(#banner.show) #dial, body.touch:has(#consent:not([hidden])) #dial { opacity: 0; }

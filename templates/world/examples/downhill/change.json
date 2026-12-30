@@ -1,0 +1,29 @@
+{
+  "hero": "m3",
+  "vehicle": {
+    "frame": "#C23B22",
+    "fork": "#E9E4D6",
+    "speed": 7.5
+  },
+  "light": {
+    "sun": "#FFD9A8",
+    "strength": 5.6,
+    "exposure": 0.62,
+    "sky": "#C4D4EA",
+    "ground": "#8C7E58",
+    "haze": 0.0002
+  },
+  "opening": {
+    "seconds": 7,
+    "distance": 20
+  },
+  "level": {
+    "gates": 5,
+    "stretches": [
+      { "name": "Rock", "above": 1440, "cover": "rock" },
+      { "name": "Meadow", "above": 1385, "cover": "meadow" },
+      { "name": "Forest", "above": 0, "cover": "forest" }
+    ],
+    "water": { "altitude": 1205, "at": [60, 1180], "size": 900 }
+  }
+}

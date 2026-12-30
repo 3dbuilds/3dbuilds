@@ -1,0 +1,11 @@
+// The first visitor is fetched and drawn behind the loading picture, wherever they stand, and afterwards everything is as always.
+import assert from 'node:assert/strict'; import { test } from 'node:test'; import * as THREE from 'three/webgpu'; import { createWalkers } from '../../engine/src/walkers.js';
+const make = (groups, loadModel, at = [0, 0, 0]) => { const scene = new THREE.Scene(); const route = Array.from({ length: 41 }, (_, i) => [0, 0, -i * 10]); const cum = route.map((_, i) => i * 10); const player = { position: new THREE.Vector3(...at), blob: new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicNodeMaterial()) };
+  return { scene, player, w: createWalkers({ scene, loadModel, route, cum, player, groups, heightmap: { ground: () => 0, sample: () => 0, walkable: () => true } }) }; };
+const body = async () => { const g = new THREE.Group(); g.add(new THREE.Mesh(new THREE.BoxGeometry(), new THREE.MeshStandardNodeMaterial())); return g; };
+test('nobody there: nothing to wait for, nothing to show', async () => { const { w } = make([], () => assert.fail('nothing is fetched')); await w.first(); assert.equal(w.sample(true), false); assert.equal(w.sample(false), false); });
+test('the nearest one is fetched, shown though far away, and gone again', async () => {
+  const asked = []; const { w } = make([{ who: ['b'], at: 390, stay: true }, { who: ['a'], at: 300, photo: true }], async (f) => { asked.push(f); return body(); }); await w.first(); assert.equal(asked.length, 1); assert.match(asked[0], /a\.glb$/); const p = w.list.find((q) => q.name === 'a'); assert.ok(p.rig);
+  assert.equal(w.sample(true), true); assert.ok(p.root.visible); assert.ok(p.phone.visible, 'with a phone, since somebody has one'); w.update(0.0001); assert.ok(p.root.visible, 'far beyond where people are shown'); assert.ok(p.phone.visible); w.sample(false); assert.ok(!p.root.visible && !p.phone.visible); w.update(0.016); assert.ok(!p.root.visible); assert.equal(asked.length, 1);
+});
+test('one who cannot be fetched holds nothing up', async () => { const warn = console.warn; console.warn = () => {}; try { const { w } = make([{ who: ['a'], at: 20 }], async () => { throw new Error('gone'); }); await w.first(); assert.equal(w.sample(true), false); w.update(0.016); } finally { console.warn = warn; } });

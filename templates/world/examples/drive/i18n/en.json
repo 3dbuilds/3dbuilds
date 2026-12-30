@@ -1,0 +1,23 @@
+{
+  "app.title": "The Hill Road",
+  "place.title": "Open country",
+  "place.landmark": "The Hill Road",
+  "place.trail": "The road over the hills",
+  "intro.line": "Get in, drive over the hills and stop where the road ends.",
+  "tasks.intro": "One car, one road, and a needle of rock at the end of it.",
+  "objective.gates": "Drive through the gates ({n} of {total})",
+  "objective.end": "Drive to the end of the road",
+  "press.end": "Stop and look",
+  "stamp.park": "Sample drive",
+  "stamp.name": "The Hill Road",
+  "ending.title": "The Hill Road",
+  "ending.text": "The engine ticks as it cools. The needle was here before the road.",
+  "pp.where": "Made-up hills",
+  "pp.caption": "At the end of the road",
+  "pp.shareText": "I drove the hill road to its end.",
+  "map.start": "Start",
+  "map.end": "End",
+  "banner.gate": "Gate {n} of {total}",
+  "banner.gates": "All gates passed",
+  "hint.turnback": "The way is behind you. Turn back."
+}

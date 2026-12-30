@@ -1,0 +1,9 @@
+{
+  "sets": [
+    {"name": "rocks_ground_02", "colour": "col", "even": 0.75, "to": ["#E9E1D4", 0.45, 0.75], "cap": 0.2},
+    {"name": "rocky_terrain_02", "colour": "diff", "even": 0.3, "grass": ["#9A8768", "#86735A"], "stone": "#8F877A"},
+    {"name": "aerial_grass_rock", "colour": "diff", "even": 0.35, "grass": ["#9A8768", "#86735A"], "stone": "#8F877A"},
+    {"name": "road_damaged", "colour": "diff", "even": 0.55, "to": ["#EBE8E1", 0.1, 0.8]},
+    {"name": "dry_ground_rocks", "colour": "diff", "even": 0.7, "to": ["#EFE3D0", 0.5, 0.76]}
+  ]
+}
