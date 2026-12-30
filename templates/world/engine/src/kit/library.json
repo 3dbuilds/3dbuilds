@@ -1,0 +1,47 @@
+{
+  "licences": ["CC0"],
+  "roles": {
+    "wall": "cliff, mountainside, rock face (3D model, broad, layered)",
+    "cliff": "cliff, coast, quarry (3D model, upright)",
+    "slab": "rock face, outcrop (3D model, flat, broken edge)",
+    "block": "boulder (3D model, closed on all sides, angular)",
+    "round": "boulder, weathered (3D model, closed)",
+    "flat": "boulder, flat, slab (3D model, closed)",
+    "rubble": "rock set, stones, scree (3D model, five or more small ones in one file)",
+    "tuft": "grass, shrub, heather (3D model with single stalks, not a flat lawn)",
+    "gravel": "gravel, shingle, pebbles (surface, 2 m wide)",
+    "hill": "aerial, terrain (surface, 50 m or wider)",
+    "turf": "grass, meadow, forest floor from above (surface, 10 to 20 m)",
+    "earth": "dry earth, soil, sand, leaves (surface, 2 m wide)",
+    "tar": "asphalt, concrete, cobbles, dirt track (surface, 2 to 4 m)",
+    "sky": "pure sky (HDRI, 8K): the weather and the height of the sun wanted, at most 5 degrees off"
+  },
+  "lands": {
+    "limestone ridge": ["wall", "cliff", "slab", "block", "round", "rubble"],
+    "dry mountain": ["slab", "block", "round", "flat", "rubble", "tuft", "gravel", "hill", "turf", "earth", "sky"],
+    "cut bank": ["slab", "rubble", "earth"],
+    "roadside": ["tar", "gravel", "tuft"],
+    "steppe": ["block", "flat", "tuft", "turf", "hill", "sky"],
+    "desert": ["block", "flat", "gravel", "earth", "sky"],
+    "alpine": ["wall", "block", "rubble", "tuft", "turf", "hill", "sky"],
+    "rocky coast": ["cliff", "block", "rubble", "gravel", "sky"],
+    "gorge": ["wall", "cliff", "block", "rubble", "gravel", "sky"],
+    "forest": ["block", "rubble", "tuft", "earth", "sky"]
+  },
+  "materials": [
+    {"id": "mountainside", "kind": "rock", "address": "https://polyhaven.com/a/mountainside", "author": "Dario Barresi, Rico Cilliers", "licence": "CC0", "serves": ["wall"], "lands": ["limestone ridge", "dry mountain", "alpine"], "look": "a broad, layered face of rock"},
+    {"id": "coastal_cliff_02", "kind": "rock", "address": "https://polyhaven.com/a/coastal_cliff_02", "author": "Rob Tuytel", "licence": "CC0", "serves": ["cliff"], "lands": ["limestone ridge", "rocky coast", "gorge"], "look": "an upright cliff with deep joints", "note": "open at the back: drawn from both sides, and never placed where one can walk behind it"},
+    {"id": "rock_face_02", "kind": "rock", "address": "https://polyhaven.com/a/rock_face_02", "author": "Dario Barresi, Rico Cilliers", "licence": "CC0", "serves": ["slab"], "lands": ["limestone ridge", "dry mountain", "cut bank"], "look": "one flat, broken face", "note": "open at the back: black from behind at close range"},
+    {"id": "boulder_01", "kind": "rock", "address": "https://polyhaven.com/a/boulder_01", "author": "Rico Cilliers", "licence": "CC0", "serves": ["block"], "lands": ["limestone ridge", "dry mountain", "alpine", "rocky coast"], "look": "a closed, angular block"},
+    {"id": "namaqualand_boulder_03", "kind": "rock", "address": "https://polyhaven.com/a/namaqualand_boulder_03", "author": "Jenelle van Heerden, Dario Barresi", "licence": "CC0", "serves": ["round"], "lands": ["limestone ridge", "dry mountain", "desert", "steppe"], "look": "a closed block with worn edges"},
+    {"id": "namaqualand_boulder_05", "kind": "rock", "address": "https://polyhaven.com/a/namaqualand_boulder_05", "author": "Jenelle van Heerden, Dario Barresi", "licence": "CC0", "serves": ["flat"], "lands": ["dry mountain", "desert", "steppe"], "look": "a low, flat block"},
+    {"id": "rock_moss_set_02", "kind": "rock", "address": "https://polyhaven.com/a/rock_moss_set_02", "author": "Kless Gyzen", "licence": "CC0", "pieces": 7, "serves": ["rubble"], "lands": ["cut bank", "limestone ridge", "dry mountain", "alpine", "forest"], "look": "seven small stones", "note": "the moss goes when its colour is drawn to grey (keep 0.25)"},
+    {"id": "grass_medium_02", "kind": "grass", "address": "https://polyhaven.com/a/grass_medium_02", "author": "Rico Cilliers", "licence": "CC0", "serves": ["tuft"], "lands": ["dry mountain", "steppe", "alpine", "roadside"], "look": "knee-high clumps", "note": "the colour follows the season: straw in October"},
+    {"id": "rocks_ground_02", "kind": "ground", "address": "https://polyhaven.com/a/rocks_ground_02", "author": "Rob Tuytel", "licence": "CC0", "serves": ["gravel"], "lands": ["dry mountain", "roadside", "desert"], "look": "gravel with single stones"},
+    {"id": "rocky_terrain_02", "kind": "ground", "address": "https://polyhaven.com/a/rocky_terrain_02", "author": "Amal Kumar", "licence": "CC0", "serves": ["hill"], "lands": ["dry mountain", "steppe", "alpine"], "look": "grass and stone from high above", "note": "one picture shows some 90 metres: only for far slopes"},
+    {"id": "aerial_grass_rock", "kind": "ground", "address": "https://polyhaven.com/a/aerial_grass_rock", "author": "Rob Tuytel", "licence": "CC0", "serves": ["turf"], "lands": ["dry mountain", "steppe", "alpine"], "look": "grass with stone from above", "note": "one picture shows some 15 metres"},
+    {"id": "road_damaged", "kind": "ground", "address": "https://polyhaven.com/a/road_damaged", "author": "Dimitrios Savva", "licence": "CC0", "serves": ["tar"], "lands": ["roadside"], "look": "old, cracked tar"},
+    {"id": "dry_ground_rocks", "kind": "ground", "address": "https://polyhaven.com/a/dry_ground_rocks", "author": "Rob Tuytel", "licence": "CC0", "serves": ["earth"], "lands": ["dry mountain", "cut bank", "desert"], "look": "dry earth with small stones"},
+    {"id": "rustig_koppie_puresky", "kind": "sky", "address": "https://polyhaven.com/a/rustig_koppie_puresky", "author": "Greg Zaal, Jarod Guest", "licence": "CC0", "file": "clear", "serves": ["sky"], "lands": ["dry mountain", "desert", "steppe"], "look": "clear, small white clouds on one side", "note": "sun 28.3 degrees high: for a game sun between 23 and 33"}
+  ]
+}

@@ -1,0 +1,34 @@
+// Passing gates by the metres along the way: short cuts, gates left out, backwards, back and forth, being put back after a fall.
+import assert from 'node:assert/strict'; import { test } from 'node:test'; import { createGates, KINDS, raceFaults } from '../../engine/src/race/gates.js'; import { fromWire, toWire } from '../../engine/src/race/racer.js'; import { pack, unpack } from '../../engine/src/race/wire.js';
+const race = { start: 0, gates: [100, 200, 300], finish: 400 };
+// legs: [from, to, metres a second along the way that counts, metres a second really ridden]; a leg that does not begin where the last one ended is a leap
+const go = (legs, fps = 60) => { const g = createGates(race); g.start(0); let t = 0; const seen = []; for (const [a, b, fast, v = fast] of legs) { const T = Math.abs(b - a) / fast; for (let q = 0; q <= T + 1e-9; q += 1 / fps) { seen.push(...g.step(a + Math.sign(b - a) * fast * q, t, v)); t += 1 / fps; } seen.push(...g.step(b, t, v)); t += 1 / fps; } return { g, seen: seen.filter((e) => !e.over).map((e) => (e.finish ? 'finish' : e.gate)), over: seen.filter((e) => e.over), all: seen }; };
+test('all gates in order and the finish, each once, timed between two frames', () => { for (const fps of [20, 60]) { const { seen, all, g } = go([[0, 410, 20]], fps); assert.deepEqual(seen, [0, 1, 2, 'finish']); all.forEach((e, i) => assert.ok(Math.abs(e.time - (5 * (i + 1))) < 0.002, `${e.time}`)); assert.equal(g.done, true); } });
+test('a short cut that gives its metres in proportion passes, up to three times as fast as one rides', () => { assert.deepEqual(go([[0, 210, 20], [210, 290, 50, 18], [290, 410, 20]]).seen, [0, 1, 2, 'finish']); });
+test('a gate left out: no finish, and it is named, until one has gone back and through it', () => {
+  const cut = go([[0, 150, 20], [250, 420, 20]]); assert.deepEqual(cut.seen, [0]); assert.equal(cut.g.missed, 1); assert.equal(cut.g.done, false); assert.deepEqual(go([[0, 150, 20], [250, 420, 20], [420, 190, 20], [190, 410, 20]]).seen, [0, 1, 2, 'finish']); assert.deepEqual(go([[0, 50, 20], [390, 410, 20]]).seen, []);
+});
+test('who crosses the finish with a gate left out is told to have arrived, without a time, and can still make it good', () => {
+  const a = go([[0, 150, 20], [250, 420, 20]]); assert.deepEqual(a.over, [{ over: true, missed: 1 }]); assert.equal(a.g.done, false); assert.deepEqual(go([[0, 410, 20]]).over, []); assert.deepEqual(go([[0, 150, 20], [450, 460, 20]]).over, []); const b = go([[0, 150, 20], [250, 420, 20], [420, 190, 20], [190, 410, 20]]); assert.equal(b.over.length, 1); assert.equal(b.g.done, true);
+});
+test('alone the clock begins at the start gate, not before, however long one looks around', () => {
+  const g = createGates({ ...race, start: 20 }); g.wait(); const seen = []; let t = 0; const ride = (a, b, v) => { const T = Math.abs(b - a) / v; for (let q = 0; q <= T; q += 1 / 60) { seen.push(...g.step(a + Math.sign(b - a) * v * q, t, v)); t += 1 / 60; } }; ride(5, 12, 1); ride(12, 5, 1); ride(5, 415, 20); assert.deepEqual(seen.map((e) => (e.start ? 'start' : e.finish ? 'finish' : e.gate)), ['start', 0, 1, 2, 'finish']); assert.ok(Math.abs(seen.at(-1).time - 19) < 0.01, `${seen.at(-1).time}`); assert.notEqual(KINDS.room, KINDS.alone);
+});
+test('the speed may be left out', () => { const g = createGates(race); g.start(0); const seen = []; for (let t = 0; t < 21; t += 1 / 20) seen.push(...g.step(t * 20, t)); assert.deepEqual(seen.map((e) => e.gate ?? 'finish'), [0, 1, 2, 'finish']); });
+test('backwards passes nothing, back and forth over one gate counts it once', () => { assert.deepEqual(go([[350, 50, 20]]).seen, []); assert.deepEqual(go([[0, 105, 20], [105, 95, 5], [95, 105, 5], [105, 95, 5], [95, 110, 5]]).seen, [0]); assert.deepEqual(go([[150, 90, 20], [90, 110, 20]]).seen, [0]); });
+test('put back on the way after a fall: what was passed stays passed and is not counted again', () => { assert.deepEqual(go([[0, 215, 20], [190, 215, 20], [92, 410, 20]]).seen, [0, 1, 2, 'finish']); });
+test('before the start and after the finish nothing counts; a wrong list is refused in words', () => {
+  const g = createGates(race); assert.deepEqual(g.step(99, 0, 20), []); assert.deepEqual(g.step(101, 0.1, 20), []); assert.deepEqual(raceFaults(race), []); assert.match(raceFaults({ gates: [50, 40], finish: 90 })[0], /gates\.1 at 40/); assert.match(raceFaults({ gates: 'x', finish: 90 })[0], /have to be metres/); assert.throws(() => createGates({ finish: 2 }), /finish at 2/);
+});
+test('the same names on both sides, acts by name', () => {
+  const r = { x: 1.5, y: 2, z: -3, yaw: 0.5, v: 12, lean: -0.2, air: true, act: 'whip', how: 0.4, run: 321.5 }; const back = fromWire(unpack(pack(toWire(r, 5000, ['jump', 'whip']))), ['jump', 'whip']); assert.equal(back.act, 'whip'); assert.equal(back.air, true); for (const air of [true, false]) for (const side of [-1, 0, 1]) { const q = unpack(pack(toWire({ ...r, side, air }, 1, ['jump', 'whip']))); assert.equal(q.side, side); assert.equal(q.air, air); } assert.equal(back.side, 0); assert.ok(Math.abs(back.how - 0.4) < 0.003 && Math.abs(back.run - 321.5) < 1e-3);
+  assert.throws(() => toWire({ ...r, act: 'flip' }, 0, ['jump']), /"flip" is not in acts/); assert.throws(() => toWire({ ...r, run: undefined }, 0, []), /the rider's run is undefined/); assert.equal(fromWire({ act: 9 }, ['jump']).act, '');
+});
+test('beside the posts a gate does not count, until one goes back and through; the finish counts anyway', () => {
+  const g = createGates(race); g.start(0); const seen = []; let t = 0; const ride = (a, b, beside) => { for (let q = 0; q <= Math.abs(b - a) / 20; q += 1 / 60) { seen.push(...g.step(a + Math.sign(b - a) * 20 * q, t, 20, beside)); t += 1 / 60; } }; ride(0, 95, false); ride(95, 105, true); assert.equal(g.missed, 0); assert.deepEqual(seen, []); ride(105, 95, false); ride(95, 105, false); assert.equal(g.missed, null); ride(105, 390, false); ride(390, 410, true); assert.deepEqual(seen.map((e) => e.gate ?? 'finish'), [0, 1, 2, 'finish']);
+});
+test('a real downhill course: from the grid behind the start, by the way and by the short cut', () => {
+  const course = { start: 24, gates: [351.5, 689, 1081], finish: 1340 }; assert.deepEqual(raceFaults(course), []); const T = {}; for (const cut of [false, true]) for (const fps of [20, 60]) {
+    const g = createGates(course); g.start(0); const seen = []; let real = 0; let t = 0; for (; !g.done && t < 300; t += 1 / fps) { real += 10.2 / fps; const m = 19.4 + real; const run = !cut || m < 112 ? m : m < 112 + 147.4 ? 112 + ((m - 112) * 168) / 147.4 : m + 168 - 147.4; seen.push(...g.step(run, t, 10.2)); } assert.deepEqual(seen.map((e) => e.gate ?? 'finish'), [0, 1, 2, 'finish']); T[cut] = seen[3].time; }
+  assert.ok(Math.abs(T[false] - T[true] - 20.6 / 10.2) < 0.05, `${T[false]} ${T[true]}`);
+});

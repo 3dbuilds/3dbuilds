@@ -1,0 +1,42 @@
+// The scenery of a long road (engine/src/kit): what may be said, what is refused, the library of materials, the land out of numbers, and the measures of the picture check.
+import assert from 'node:assert/strict'; import { execFileSync, spawnSync } from 'node:child_process'; import { existsSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path'; import { test } from 'node:test'; import { fileURLToPath } from 'node:url';
+import { longRules } from '../../engine/src/country/rules.js'; import { LANDS, MOST, sceneryFaults, SKIES, weighScenery } from '../../engine/src/kit/settings.js'; import { choose, faults, library } from '../../tools/materials/choose.mjs'; import { landOf, routeOf, shapeFaults } from '../../tools/long/shape.mjs';
+import { adviceOf, fineOf, LIGHT, lightOf, POINTS, spotsOf, verdict } from '../pictures.mjs'; import { greyPng, webpSize } from '../stage.mjs';
+const root = fileURLToPath(new URL('../../', import.meta.url)); const at = (f) => join(root, f);
+const shape = () => ({ road: { corners: [[-600, 0], [-200, 60], [200, -40], [600, 20]], radius: 60 }, points: [[-600, 0, 24], [0, 10, 30], [600, 20, 22]], hills: { height: 20, wide: 300 }, coast: { line: [[-900, 160], [0, 170], [900, 160]], land: 'left', cliff: 20, deep: 25 }, seed: 3 });
+
+test('scenery is optional, and says in words what cannot be', () => {
+  const { rules } = longRules({}); assert.equal(rules.scenery.optional, true); assert.deepEqual(sceneryFaults(undefined), []); assert.deepEqual(sceneryFaults({ land: 'alpine', sky: 'clear', sunFrom: 200 }), []);
+  const said = (s, l) => sceneryFaults({ land: 'alpine', ...s }, l).map((f) => `${f.at} ${f.say}`).join('\n'); assert.match(said({ sunFrom: 90 }), /sunFrom does nothing without sky/); assert.match(said({ rock: { views: [{ at: 900, side: 'left' }] } }, 800), /beyond the end/); assert.match(said({ rock: { ridges: [{ line: [[0, 0], [10, 0]], height: 40 }] } }), /longer than the wall/);
+  const wall = (hole) => said({ rock: { ridges: [{ line: [[0, 0], [200, 0]], height: 40, hole: { along: 0.5, ...hole } }] } }); assert.match(wall({ up: 34, size: 8 }), /lie lower/); assert.match(wall({ up: 6, size: 9 }), /into the ground/); assert.equal(wall({ up: 20, size: 8 }), '');
+});
+test('more of it weighs more, and a weak device gets less', () => { const w = (amount, tier) => weighScenery({ land: 'alpine', rock: { amount } }, tier); assert.ok(w(1, 'high') > w(0.2, 'high')); assert.ok(w(1, 'high') > w(1, 'mid') && w(1, 'mid') > w(1, 'low')); assert.equal(weighScenery({ land: 'alpine', rock: { amount: 0 }, grass: { amount: 0 } }, 'high'), 0); assert.deepEqual(Object.keys(MOST), ['high', 'mid', 'low']); });
+test('every material may be given away, names its author, and is in SOURCES.md; one without a licence is refused', () => {
+  assert.deepEqual(faults(), []); assert.equal(library.materials.length, 14); const sources = readFileSync(at('SOURCES.md'), 'utf8'); for (const m of library.materials) { assert.equal(m.licence, 'CC0', m.id); assert.ok(sources.includes(`${m.address})`), m.id); }
+  const more = (m) => faults({ ...library, materials: [...library.materials, { ...library.materials[0], id: 'new', ...m }] }).join(); assert.match(more({ licence: 'CC BY-NC 4.0' }), /not allowed/); assert.match(more({ licence: undefined }), /not allowed/); assert.match(more({ author: '' }), /no author/);
+  for (const land of Object.keys(LANDS)) { const { have, missing } = choose(land); assert.ok(have.length + missing.length > 0, land); } assert.throws(() => choose('moon'), /no land/);
+});
+test('the files are there, and a weak device needs little of them', () => {
+  for (const f of ['rocks.bin', 'rock-high.webp', 'rock-low.webp', 'rock-relief.webp', 'tufts.webp', 'ground-high.webp', 'ground-low.webp', 'ground-relief.webp']) assert.ok(existsSync(at(`engine/public/kit/${f}`)), f); for (const s of Object.values(SKIES)) for (const t of ['high', 'mid', 'low']) assert.ok(existsSync(at(`engine/public/sky/${s.name}-${t}.webp`)));
+  assert.ok(['kit/rocks.bin', 'kit/rock-low.webp', 'kit/tufts.webp', 'kit/ground-low.webp', 'sky/clear-low.webp'].reduce((s, f) => s + statSync(at(`engine/public/${f}`)).size, 0) < 1.1e6);
+});
+test('a land out of numbers: the road runs evenly, the sea lies on its side, the same numbers give the same land', () => {
+  const s = shape(); const road = routeOf(s.road); assert.deepEqual(road[0], [-600, 0]); for (let i = 1; i < road.length - 1; i++) { const l = Math.hypot(road[i][0] - road[i - 1][0], road[i][1] - road[i - 1][1]); assert.ok(l > 3 && l < 5, `${i}: ${l}`); }
+  const high = landOf(s); const again = landOf(shape()); for (const [x, z] of [[0, 0], [130, -400], [-500, 90]]) { assert.ok(high(x, z) > 2); assert.equal(high(x, z), again(x, z)); } for (const [x, z] of [[0, 400], [-500, 600]]) assert.ok(high(x, z) < 0); assert.notEqual(landOf({ ...s, seed: 9 })(130, -400), high(130, -400));
+  assert.deepEqual(shapeFaults(s), []); assert.match(shapeFaults({ ...s, sea: 1 }).join(), /"sea" is not known/); assert.match(shapeFaults({ ...s, points: [] }).join(), /points/); assert.throws(() => landOf({ road: s.road }), /points/);
+  const d = mkdtempSync(join(tmpdir(), 'shape-')); try { writeFileSync(join(d, 'shape.json'), JSON.stringify(s)); assert.match(execFileSync(process.execPath, [at('tools/long/shape.mjs'), d], { encoding: 'utf8' }), /metres of road/); assert.ok(JSON.parse(readFileSync(join(d, 'route.json'), 'utf8')).routes[0].points.length > 200); writeFileSync(join(d, 'shape.json'), '{}'); const r = spawnSync(process.execPath, [at('tools/long/shape.mjs'), d], { encoding: 'utf8' }); assert.equal(r.status, 1); assert.match(r.stderr, /road\.corners/); } finally { rmSync(d, { recursive: true, force: true }); }
+});
+const plain = (w, h, f) => { const d = new Uint8ClampedArray(w * h * 4); for (let i = 0; i < w * h; i++) { const v = f(i % w, Math.floor(i / w)); d.set([v, v, v, 255], i * 4); } return d; };
+test('light and dark: a full range is good, a dull one and a burnt one are not', () => { const m = (f) => lightOf(plain(100, 100, f), LIGHT); assert.equal(m((x) => 10 + x * 2).ok, true); assert.equal(m(() => 110).ok, false); assert.equal(m((x) => (x < 50 ? 255 : 10)).ok, false); assert.equal(m((x) => (x < 50 ? 0 : 200)).ok, false); });
+test('it names what to move first, and which way', () => {
+  const say = (m) => adviceOf({ dark: 10, bright: 200, white: 0, black: 0, ok: false, ...m }); assert.equal(adviceOf({ ok: true }), ''); assert.match(say({ bright: 120 }), /^light.exposure up/); assert.match(say({ white: 0.03 }), /^light.exposure down/); assert.match(say({ black: 0.03 }), /^light.shade up/);
+  assert.match(say({ dark: 50 }), /^light.shade down/); assert.match(say({ dark: 50, bright: 120 }), /^light.strength up/); assert.match(say({ white: 0.03, black: 0.03 }), /^light.strength down/);
+  const { shade, exposure, strength, haze } = longRules({}).rules.light.of; assert.equal(shade.optional, true); assert.deepEqual([shade.min, shade.max], [0.4, 2]); assert.ok(exposure && strength && haze);
+});
+test('fine detail counts only the ground near by', () => { const noise = (x, y) => 120 + ((x * 7 + y * 13) % 5) * 8; assert.ok(fineOf(plain(100, 100, noise), 100, 100) > 5); assert.equal(fineOf(plain(100, 100, (x, y) => (y < 50 ? noise(x, y) : 128)), 100, 100), 0); });
+test('scores: the line, a reason for each, and no 4 for light the picture does not hold', () => {
+  const all = (n) => Object.fromEntries(POINTS.map((p) => [p, [n, 'why']])); assert.equal(verdict(all(4)).ok, true); assert.equal(verdict({ ...all(5), wear: [3, 'why'] }).ok, false); assert.equal(verdict({ ...all(4), sky: [4, ''] }).ok, false); assert.match(verdict({}).wrong.join(), /no score/);
+  const dull = [['p1', { ok: false, dark: 70, bright: 120 }]]; assert.match(verdict(all(4), dull).wrong.join(), /does not hold the numbers/);
+});
+test('places along the road, and what cannot be one', () => { assert.deepEqual(spotsOf('120,480:right').map((s) => s.name), ['at-120', 'at-480-right']); assert.deepEqual(spotsOf(), []); assert.throws(() => spotsOf('12:up'), /metres along/); assert.throws(() => spotsOf('x'), /metres along/); });
+test('plain grey in the size of the photograph', () => { const [w, h] = webpSize(readFileSync(at('engine/public/kit/ground-low.webp'))); assert.ok(w >= 256 && h >= 256 && h <= 16384); const p = greyPng(w, h); assert.equal(p.readUInt32BE(16), w); assert.equal(p.readUInt32BE(20), h); });

@@ -1,0 +1,20 @@
+{
+  "app.title": "The Lookout",
+  "place.title": "A small hill",
+  "place.landmark": "The Lookout",
+  "place.trail": "The path round the hill",
+  "intro.line": "Follow the path and see what is behind the hill.",
+  "tasks.intro": "One path, one hill, and something tall behind it.",
+  "objective.lookout": "Walk up to the lookout",
+  "press.lookout": "Look out",
+  "banner.lookout": "You made it",
+  "map.start": "Start",
+  "map.lookout": "Lookout",
+  "stamp.park": "Sample walk",
+  "stamp.name": "The Lookout",
+  "ending.title": "The Lookout",
+  "ending.text": "The needle has stood here longer than the path.",
+  "pp.where": "A made-up hill",
+  "pp.caption": "At the rail, late in the day",
+  "pp.shareText": "I walked up to the lookout."
+}

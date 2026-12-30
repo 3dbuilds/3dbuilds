@@ -1,0 +1,73 @@
+{
+  "hero": "m3",
+  "vehicle": {
+    "frame": "#E9E4D6",
+    "fork": "#E0A526",
+    "speed": 6
+  },
+  "light": {
+    "sun": "#FFD9A8",
+    "strength": 5.6,
+    "exposure": 0.62,
+    "sky": "#C4D4EA",
+    "ground": "#8C7E58",
+    "haze": 0.0006
+  },
+  "opening": {
+    "seconds": 7,
+    "distance": 20
+  },
+  "level": {
+    "road": [
+      [
+        150,
+        190
+      ],
+      [
+        90,
+        150
+      ],
+      [
+        110,
+        80
+      ],
+      [
+        40,
+        40
+      ],
+      [
+        -30,
+        80
+      ],
+      [
+        -90,
+        40
+      ],
+      [
+        -80,
+        -40
+      ],
+      [
+        -10,
+        -90
+      ],
+      [
+        60,
+        -70
+      ]
+    ],
+    "hills": 9,
+    "gates": 3,
+    "sight": {
+      "at": [
+        110,
+        -160
+      ],
+      "height": 34
+    },
+    "trees": 320,
+    "stones": 60,
+    "grass": 1.1,
+    "seed": 8
+  }
+}

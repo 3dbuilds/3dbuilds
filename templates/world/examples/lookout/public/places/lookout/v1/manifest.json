@@ -1,0 +1,13 @@
+{
+  "place": "lookout",
+  "version": 1,
+  "ao": "shape",
+  "units": "metres; x to the east, z to the south, y up",
+  "models": { "character": "../../../people/v1/w1.glb" },
+  "textures": {},
+  "instances": {},
+  "heightmap": { "own": true },
+  "farTerrain": { "own": true },
+  "shadow": { "half": 75, "step": 16, "bias": -0.0005, "normalBias": 0.05 },
+  "colorScript": { "sunElevationDeg": 16, "sunAzimuthDeg": 248 }
+}

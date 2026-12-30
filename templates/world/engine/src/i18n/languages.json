@@ -1,0 +1,9 @@
+{
+  "live": ["en", "zh", "de", "es"],
+  "names": {
+    "en": "English", "zh": "中文", "de": "Deutsch", "es": "Español", "pt": "Português", "fr": "Français", "it": "Italiano",
+    "nl": "Nederlands", "pl": "Polski", "tr": "Türkçe", "ru": "Русский", "id": "Bahasa Indonesia", "vi": "Tiếng Việt", "th": "ไทย",
+    "ja": "日本語", "ko": "한국어", "zh-tw": "繁體中文", "hi": "हिन्दी", "ar": "العربية"
+  },
+  "dates": { "en": "en-US", "zh": "zh-CN", "zh-tw": "zh-TW", "pt": "pt-BR" }
+}

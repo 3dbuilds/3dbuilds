@@ -1,0 +1,256 @@
+{
+ "metres": 4295,
+ "far": {
+  "file": "far.bin.gz",
+  "bytes": 76273,
+  "triangles": 20268,
+  "files": [
+   "far.bin.gz",
+   "forest.bin.gz"
+  ]
+ },
+ "blocks": [
+  {
+   "block": 0,
+   "route": 0,
+   "from": 0,
+   "to": 390,
+   "files": [
+    {
+     "file": "0.bin.gz",
+     "bytes": 28822
+    },
+    {
+     "file": "0-things.bin.gz",
+     "bytes": 2878
+    }
+   ],
+   "triangles": 14630,
+   "things": [
+    0,
+    100,
+    44
+   ]
+  },
+  {
+   "block": 1,
+   "route": 0,
+   "from": 390,
+   "to": 781,
+   "files": [
+    {
+     "file": "1.bin.gz",
+     "bytes": 25593
+    },
+    {
+     "file": "1-things.bin.gz",
+     "bytes": 29632
+    }
+   ],
+   "triangles": 13376,
+   "things": [
+    0,
+    98,
+    1448
+   ]
+  },
+  {
+   "block": 2,
+   "route": 0,
+   "from": 781,
+   "to": 1171,
+   "files": [
+    {
+     "file": "2.bin.gz",
+     "bytes": 23790
+    },
+    {
+     "file": "2-things.bin.gz",
+     "bytes": 29550
+    }
+   ],
+   "triangles": 13252,
+   "things": [
+    0,
+    94,
+    1452
+   ]
+  },
+  {
+   "block": 3,
+   "route": 0,
+   "from": 1171,
+   "to": 1562,
+   "files": [
+    {
+     "file": "3.bin.gz",
+     "bytes": 28795
+    },
+    {
+     "file": "3-things.bin.gz",
+     "bytes": 32642
+    }
+   ],
+   "triangles": 13008,
+   "things": [
+    62,
+    98,
+    1560
+   ]
+  },
+  {
+   "block": 4,
+   "route": 0,
+   "from": 1562,
+   "to": 1952,
+   "files": [
+    {
+     "file": "4.bin.gz",
+     "bytes": 23963
+    },
+    {
+     "file": "4-things.bin.gz",
+     "bytes": 32380
+    }
+   ],
+   "triangles": 13572,
+   "things": [
+    94,
+    97,
+    1487
+   ]
+  },
+  {
+   "block": 5,
+   "route": 0,
+   "from": 1952,
+   "to": 2343,
+   "files": [
+    {
+     "file": "5.bin.gz",
+     "bytes": 25412
+    },
+    {
+     "file": "5-things.bin.gz",
+     "bytes": 35087
+    }
+   ],
+   "triangles": 13282,
+   "things": [
+    165,
+    102,
+    1549
+   ]
+  },
+  {
+   "block": 6,
+   "route": 0,
+   "from": 2343,
+   "to": 2733,
+   "files": [
+    {
+     "file": "6.bin.gz",
+     "bytes": 24363
+    },
+    {
+     "file": "6-things.bin.gz",
+     "bytes": 35496
+    }
+   ],
+   "triangles": 13412,
+   "things": [
+    214,
+    97,
+    1515
+   ]
+  },
+  {
+   "block": 7,
+   "route": 0,
+   "from": 2733,
+   "to": 3123,
+   "files": [
+    {
+     "file": "7.bin.gz",
+     "bytes": 26876
+    },
+    {
+     "file": "7-things.bin.gz",
+     "bytes": 34561
+    }
+   ],
+   "triangles": 13382,
+   "things": [
+    190,
+    100,
+    1511
+   ]
+  },
+  {
+   "block": 8,
+   "route": 0,
+   "from": 3123,
+   "to": 3514,
+   "files": [
+    {
+     "file": "8.bin.gz",
+     "bytes": 26019
+    },
+    {
+     "file": "8-things.bin.gz",
+     "bytes": 35133
+    }
+   ],
+   "triangles": 13468,
+   "things": [
+    186,
+    92,
+    1560
+   ]
+  },
+  {
+   "block": 9,
+   "route": 0,
+   "from": 3514,
+   "to": 3904,
+   "files": [
+    {
+     "file": "9.bin.gz",
+     "bytes": 25427
+    },
+    {
+     "file": "9-things.bin.gz",
+     "bytes": 33471
+    }
+   ],
+   "triangles": 13220,
+   "things": [
+    192,
+    94,
+    1458
+   ]
+  },
+  {
+   "block": 10,
+   "route": 0,
+   "from": 3904,
+   "to": 4295,
+   "files": [
+    {
+     "file": "10.bin.gz",
+     "bytes": 28328
+    },
+    {
+     "file": "10-things.bin.gz",
+     "bytes": 31401
+    }
+   ],
+   "triangles": 14414,
+   "things": [
+    192,
+    92,
+    1367
+   ]
+  }
+ ]
+}

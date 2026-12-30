@@ -1,0 +1,23 @@
+{
+  "app.title": "The Old Track",
+  "place.title": "Quiet hills",
+  "place.landmark": "The Old Track",
+  "place.trail": "The track through the trees",
+  "intro.line": "Get on the bike and follow the track to the rock.",
+  "tasks.intro": "One bike, an old track, and a needle of rock where it ends.",
+  "objective.gates": "Ride through the gates ({n} of {total})",
+  "objective.end": "Ride to the end of the track",
+  "press.end": "Stop and look",
+  "stamp.park": "Sample ride",
+  "stamp.name": "The Old Track",
+  "ending.title": "The Old Track",
+  "ending.text": "Nobody remembers who made the track, only where it goes.",
+  "pp.where": "Made-up hills",
+  "pp.caption": "Where the track ends",
+  "pp.shareText": "I rode the old track to its end.",
+  "map.start": "Start",
+  "map.end": "End",
+  "banner.gate": "Gate {n} of {total}",
+  "banner.gates": "All gates passed",
+  "hint.turnback": "The way is behind you. Turn back."
+}

@@ -1,0 +1,28 @@
+{
+  "name": "my-3d-world",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "imports": {
+    "#engine/*": "./engine/src/*"
+  },
+  "scripts": {
+    "sample": "node template/dev.mjs --sample",
+    "sample:drive": "node template/dev.mjs --sample drive",
+    "sample:cycle": "node template/dev.mjs --sample cycle",
+    "dev": "node template/dev.mjs",
+    "build": "node template/dev.mjs --build",
+    "check": "node template/check.mjs",
+    "try": "node template/try.mjs",
+    "pictures": "node template/pictures.mjs",
+    "weigh": "node template/weigh.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}

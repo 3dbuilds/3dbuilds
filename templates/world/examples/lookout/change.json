@@ -1,0 +1,19 @@
+{
+  "hero": "w1",
+  "stance": { "arms": 0.17, "elbows": 0.27, "weight": 0, "toes": [0.06, 0.06] },
+  "light": { "sun": "#FFE2BC", "strength": 5.6, "exposure": 0.62, "sky": "#C4D4EA", "ground": "#8C7E58", "haze": 0.00045 },
+  "opening": { "seconds": 8, "distance": 22 },
+  "visitors": [
+    { "who": ["m3", "w3"], "from": 62, "to": 118, "side": 0.5, "pace": 1.15 }
+  ],
+  "level": {
+    "path": [[30, 58], [8, 50], [-18, 44], [-42, 32], [-54, 12], [-46, -8], [-26, -18], [-6, -22]],
+    "start": 1,
+    "top": 13,
+    "hill": { "at": [-4, 10], "height": 17.1, "wide": 34, "deep": 24 },
+    "sight": { "at": [6, -66], "height": 34 },
+    "stones": 40,
+    "grass": 1,
+    "seed": 7
+  }
+}

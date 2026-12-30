@@ -1,0 +1,23 @@
+{
+  "app.title": "The Long Way Down",
+  "place.title": "High pastures",
+  "place.landmark": "The Long Way Down",
+  "place.trail": "The road down to the lake",
+  "intro.line": "Four kilometres of road, all of it downhill, and a lake at the foot.",
+  "tasks.intro": "One bike and a mountain road that ends at the water.",
+  "objective.gates": "Ride through the gates ({n} of {total})",
+  "objective.end": "Ride down to the lake",
+  "press.end": "Stop and look",
+  "stamp.park": "Sample ride",
+  "stamp.name": "The Long Way Down",
+  "ending.title": "The Long Way Down",
+  "ending.text": "The road was made for hay carts. They took all day over it.",
+  "pp.where": "A made-up mountain",
+  "pp.caption": "Where the road meets the lake",
+  "pp.shareText": "I rode the long way down to the lake.",
+  "map.start": "Top",
+  "map.end": "Lake",
+  "banner.gate": "Gate {n} of {total}",
+  "banner.gates": "All gates passed",
+  "hint.turnback": "The way is behind you. Turn back."
+}

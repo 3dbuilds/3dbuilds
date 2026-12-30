@@ -1,0 +1,9 @@
+{
+  "name": "The Hill Road",
+  "slug": "drive",
+  "id": "sample/drive",
+  "cover": "loading/cover.jpg",
+  "languages": [
+    "en"
+  ]
+}
