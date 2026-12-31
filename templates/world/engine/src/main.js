@@ -9,6 +9,7 @@ import { warm } from './warm.js';
 import { crewFor, helpers, remember } from './helpers.js';
 import { KEYS } from './brand.js';
 import { addressOf, comeBack, keepRide, lostBefore, takeRide } from './comeback.js';
+import { begin, tierFor } from './drawn-with.js';
 import { inBackground, patience, stuck } from './making.js';
 import { onlyShapes } from './shapes.js';
 import { once } from './once.js';
@@ -52,11 +53,14 @@ document.body.classList.toggle('touch', isTouch);
 // Automatic quality: phones start on low, tablets and weaker or WebGL2-only computers on mid, the rest on high.
 // The frame loop also lowers the render resolution when the frame rate stays low.
 const weak = (navigator.deviceMemory || 8) <= 4 || (navigator.hardwareConcurrency || 8) <= 4;
-const noGPU = !('gpu' in navigator) || params.has('webgl');
-const low = params.has('low') || (isTouch && (Math.min(innerWidth, innerHeight) < 820 || weak || noGPU));
+// what this computer really draws with is only known once three.js has started (drawn-with.js)
+const canvas = document.getElementById('view');
+const renderer = new THREE.WebGPURenderer({ canvas, antialias: true, forceWebGL: params.has('webgl') });
+const { gpu, failed } = await begin(renderer);
+const given = { low: params.has('low'), touch: isTouch, small: Math.min(innerWidth, innerHeight) < 820, weak, gpu }; const low = tierFor(given) === 'low';
 const look = (params.get('look') || 'R').toUpperCase() === 'S' ? 'S' : 'R';   // R realistic (default), S stylized fallback
 // graphics tiers: high (desktop), mid (recent phones, ?tier=mid), low (older phones, ?low or ?tier=low)
-const tier = params.get('tier') || (low ? 'low' : ((isTouch || weak || noGPU) ? 'mid' : 'high'));
+const tier = tierFor({ ...given, asked: params.get('tier') });
 const dotsPer = () => Number(params.get('dpr')) || (params.has('shot') ? finest(tier, devicePixelRatio) : sharpness(tier, innerWidth, innerHeight, devicePixelRatio));      // the fixed views of the reviews are as sharp as can be
 const quality = {
   low: tier === 'low',
@@ -73,14 +77,12 @@ const quality = {
 const SHOTS = { ...place.shots };
 
 const $ = (id) => document.getElementById(id);
-const canvas = $('view');
 const loadingText = $('loading-text');
 const barFill = $('bar-fill');
 
 async function start() {
   const mood = place.look[look];
-  const renderer = new THREE.WebGPURenderer({ canvas, antialias: true, forceWebGL: params.has('webgl') });
-  await renderer.init();
+  if (failed) throw failed;
   // the graphics may be lost at any moment, while the game loads too (comeback.js). Not for the fixed views of the reviews
   let playing = null; let room = () => null; let gone = false;
   if (!params.has('shot')) comeBack(renderer, { key: KEYS.lost, busy: () => Boolean(playing?.passportOpen()), reload: () => { gone = true; if (playing) { const p = playing.player.position; const id = !room() && !playing.rides.saved() && playing.rides.riding(); keepRide(KEYS.lost, id ? { id, x: p.x, z: p.z, yaw: playing.player.heading } : null); } const to = addressOf(location.href, room()); if (to === location.href) location.reload(); else location.replace(to); },

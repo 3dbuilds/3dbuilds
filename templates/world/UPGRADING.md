@@ -4,6 +4,12 @@ What each version changes for the player, and what your own `game/` needs for it
 
 The list begins at 0.1.0-dev.73. If your game is older, read all of it and play the game once from start to end after the upgrade.
 
+## 0.1.3
+
+**For the player:** on a computer whose browser offers WebGPU but has no graphics card for it, the game now starts in medium quality instead of the highest, which was too much for it: it could stand still for seconds or lose the picture. Everybody else sees what they saw before.
+
+**In `game/`:** nothing is needed. `?tier=high` in the address still asks for the highest quality.
+
 ## 0.1.2
 
 **For the player:** nothing changes.
